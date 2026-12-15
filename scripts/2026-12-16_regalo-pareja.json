@@ -1,0 +1,16 @@
+{
+ "name": "DF_2026-12-16_RegaloPareja",
+ "lang": "es",
+ "theme": "Regalo de Navidad para una pareja que duerme con la luz o la tele encendida",
+ "caption": "¿Uno quiere dormir a oscuras y el otro con la tele? 🌙 Dreamfold One: antifaz 3D con audio Bluetooth en la banda. Pack de 2 por 80 € 🎄 #regalosdenavidad #dormirmejor #antifaz #insomnio #parejas",
+ "youtube_title": "Uno quiere oscuridad, el otro la tele 🌙 #shorts",
+ "segments": [
+  {"scene": "text", "head": "Uno quiere<br><span class=\"em\">oscuridad.</span>", "say": "Uno quiere dormir a oscuras."},
+  {"scene": "lights", "head": "El otro…<br><span class=\"em\">la tele encendida.</span>", "labels": null, "say": "Y el otro, con la tele encendida."},
+  {"scene": "main", "head": "Un antifaz<br><span class=\"em\">para cada uno.</span>", "say": "Dreamfold One es un antifaz con copas 3D y audio Bluetooth."},
+  {"scene": "cups", "say": "Las copas dejan espacio para los ojos, y bloquean la luz."},
+  {"scene": "speaker", "say": "Los altavoces van dentro de la banda. Cada uno escucha lo suyo, sin molestar."},
+  {"scene": "text", "chip": "Promoción de Navidad", "head": "2 por <span class=\"em\">80 €</span>", "say": "Por Navidad, el pack de dos cuesta ochenta euros."},
+  {"scene": "end", "say": "Dreamfold. Link en la bio."}
+ ]
+}
