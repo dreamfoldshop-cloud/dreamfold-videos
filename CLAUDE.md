@@ -15,9 +15,9 @@ The owner does not review videos before they go out, so every rule below is bind
 5. `git add scripts out log.json && git commit && git push` (videos must be pushed before scheduling: Metricool downloads them from the public raw URL
    `https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/<name>.mp4`). Check the URL returns 200 before scheduling.
 6. Schedule each video in Metricool (`createScheduledPost`, blogId `8101410`, timezone `Europe/Lisbon`), providers `tiktok` and `youtube`:
-   - Video 1 tomorrow 13:00 Lisbon, video 2 tomorrow 20:00 Lisbon (= 14:00 / 21:00 Madrid).
-   - `tiktokData`: `{"isAigc": true}` (AI voice + generated visuals). `youtubeData`: `{"title": <youtube_title>, "type": "short", "madeForKids": false, "isAiGeneratedContent": true}`.
-   - text = the script's `caption`.
+   - Slots are 13:00 and 20:00 Lisbon (= 14:00 / 21:00 Madrid). Check `getScheduledPosts` and use the first day after today whose two slots are free.
+   - `tiktokData`: `{"title": <short title, required>, "isAigc": true, "privacyOption": "PUBLIC_TO_EVERYONE"}` (AI voice + generated visuals). `youtubeData`: `{"title": <youtube_title>, "type": "short", "madeForKids": false, "isAiGeneratedContent": true}`.
+   - text = the script's `caption`; media = the raw URL. `autoPublish: true`.
 7. Append both entries to `log.json` (date, name, theme, hook, url, metricool planner URL) and push.
 8. Delete `out/*.mp4` older than 10 days (already published) and push, to keep the repo small.
 9. Finish with a 3-line summary: what was scheduled, when, and any problem. If something failed, say exactly what and do not pretend it worked.
