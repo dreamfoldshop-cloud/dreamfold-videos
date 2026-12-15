@@ -1,1 +1,80 @@
-[]
+[
+ {
+  "date": "2026-12-16T13:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_V01_DormitorioNoOscuro_30s_voz_916",
+  "theme": "Dormitorio que no está oscuro",
+  "hook": "Tu dormitorio no está tan oscuro como crees",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_V01_DormitorioNoOscuro_30s_voz_916.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=-9107275565631388808",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
+ },
+ {
+  "date": "2026-12-16T20:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_2026-12-16_RegaloPareja",
+  "theme": "Pareja / Regalo de Navidad (pack de 2)",
+  "hook": "Uno quiere dormir a oscuras.",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-16_RegaloPareja.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=-2652899085536114089",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
+ },
+ {
+  "date": "2026-12-17T13:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_V02_DuermesDeLado_26s_voz_916",
+  "theme": "Dormir de lado con auriculares",
+  "hook": "¿Duermes de lado con auriculares?",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_V02_DuermesDeLado_26s_voz_916.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=2742047618669956524",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
+ },
+ {
+  "date": "2026-12-17T20:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_V03_AntifazNormal_27s_voz_916",
+  "theme": "Antifaz normal vs Dreamfold One",
+  "hook": "Antifaz normal vs Dreamfold One",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_V03_AntifazNormal_27s_voz_916.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=6587087779815313384",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
+ },
+ {
+  "date": "2026-12-18T13:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_2026-12-18_TurnoNoche",
+  "theme": "Turnos de noche: dormir de día",
+  "hook": "Sales de trabajar a las siete de la mañana. Y fuera ya es de día.",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-18_TurnoNoche.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=-5247625764639325027",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
+ },
+ {
+  "date": "2026-12-18T20:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_2026-12-18_Controles",
+  "theme": "Controles en el antifaz",
+  "hook": "Estás casi dormido, y el audio sigue sonando.",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-18_Controles.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=4213945398516861395",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
+ }
+]
