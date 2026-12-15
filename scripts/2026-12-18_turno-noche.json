@@ -1,0 +1,17 @@
+{
+ "name": "DF_2026-12-18_TurnoNoche",
+ "lang": "es",
+ "theme": "Turnos de noche: dormir de día con sol en la ventana",
+ "caption": "Trabajas de noche y te toca dormir con el sol entrando por la ventana ☀️ Dreamfold One: antifaz con copas 3D que bloquea la luz y audio Bluetooth en la banda. #turnodenoche #dormirdedia #dormirmejor #antifaz #enfermeria",
+ "youtube_title": "Trabajas de noche, duermes de día ☀️ #shorts",
+ "tiktok_title": "Trabajas de noche, duermes de día",
+ "segments": [
+  {"scene": "text", "chip": "Turno de noche", "head": "Sales a las 7.<br><span class=\"em\">Y fuera ya es de día.</span>", "size": 96, "say": "Sales de trabajar a las siete de la mañana. Y fuera ya es de día."},
+  {"scene": "text", "head": "Te toca dormir<br><span class=\"em\">con el sol en la ventana.</span>", "size": 92, "say": "Y te toca dormir con el sol entrando por la ventana."},
+  {"scene": "sleep", "chip": "Dreamfold One", "head": "Tu noche,<br><span class=\"em\">a mediodía.</span>", "say": "Con Dreamfold One, te pones el antifaz y bloqueas la luz."},
+  {"scene": "cups", "say": "Sus copas 3D dejan espacio para los ojos. Nada aprieta los párpados."},
+  {"scene": "speaker", "head": "Tu música o tu podcast<br><span class=\"em\">en la banda.</span>", "say": "Y con los altavoces en la banda, escuchas lo tuyo por Bluetooth."},
+  {"scene": "text", "head": "49 €<br><span class=\"em\">Envío gratis.</span>", "say": "Cuarenta y nueve euros, con envío gratis."},
+  {"scene": "end", "say": "Dreamfold. Link en la bio."}
+ ]
+}

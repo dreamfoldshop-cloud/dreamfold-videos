@@ -1,0 +1,17 @@
+{
+ "name": "DF_2026-12-18_Controles",
+ "lang": "es",
+ "theme": "Controles en el antifaz: pausar sin buscar el móvil a oscuras",
+ "caption": "Ya casi dormido… y tienes que buscar el móvil a oscuras para pausar 🙃 Con Dreamfold One, los botones de volumen y pausa están en el antifaz. #dormirmejor #antifaz #podcast #rutinadenoche #sueño",
+ "youtube_title": "Pausa sin buscar el móvil a oscuras 🌙 #shorts",
+ "tiktok_title": "Pausa sin buscar el móvil a oscuras",
+ "segments": [
+  {"scene": "text", "head": "Casi dormido…<br><span class=\"em\">y el audio sigue.</span>", "say": "Estás casi dormido, y el audio sigue sonando."},
+  {"scene": "text", "chip": "00:47", "head": "Buscar el móvil<br><span class=\"em\">a oscuras.</span>", "say": "Toca buscar el móvil a oscuras. Y la pantalla te despierta del todo."},
+  {"scene": "panel", "head": "Pausa<br><span class=\"em\">sin abrir los ojos.</span>", "say": "En Dreamfold One, los botones de volumen y pausa están en el antifaz."},
+  {"scene": "main", "say": "Es un antifaz con copas 3D y audio Bluetooth desde tu móvil."},
+  {"scene": "speaker", "say": "Los altavoces finos van dentro de la banda."},
+  {"scene": "wash", "say": "Y el módulo de audio se saca para lavar el antifaz a mano."},
+  {"scene": "end", "say": "Dreamfold. Link en la bio."}
+ ]
+}
