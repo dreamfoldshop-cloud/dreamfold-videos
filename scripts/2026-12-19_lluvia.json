@@ -1,0 +1,17 @@
+{
+ "name": "DF_2026-12-19_SonidoLluvia",
+ "lang": "es",
+ "theme": "Ruido blanco / sonidos de lluvia para dormir, en el antifaz",
+ "caption": "¿Te duermes con sonido de lluvia o ruido blanco? 🌧️ Con Dreamfold One suena desde la banda del antifaz, por Bluetooth desde tu móvil, y las copas 3D bloquean la luz. #ruidoblanco #sonidodelluvia #dormirmejor #antifaz #rutinadenoche",
+ "youtube_title": "Sonido de lluvia… desde el antifaz 🌧️ #shorts",
+ "tiktok_title": "Sonido de lluvia desde el antifaz",
+ "segments": [
+  {"scene": "text", "head": "¿Lluvia,<br>ruido blanco<br><span class=\"em\">o ventilador?</span>", "size": 110, "say": "¿Eres de lluvia, de ruido blanco o de ventilador para dormir?"},
+  {"scene": "text", "chip": "El problema", "head": "El móvil en la almohada<br><span class=\"em\">o un auricular clavado.</span>", "size": 88, "say": "El problema es dónde lo pones: el móvil en la almohada, o un auricular clavado en la oreja."},
+  {"scene": "speaker", "chip": "Dreamfold One", "head": "La lluvia suena<br><span class=\"em\">desde la banda.</span>", "say": "Con Dreamfold One, el sonido sale de los altavoces finos dentro de la banda."},
+  {"scene": "sleep", "say": "Lo eliges en tu móvil y llega por Bluetooth. Nada dentro de la oreja."},
+  {"scene": "cups", "head": "Y a oscuras<br><span class=\"em\">sin presión.</span>", "say": "Y las copas 3D bloquean la luz sin tocar los ojos."},
+  {"scene": "wash", "say": "Por la mañana, sacas el módulo y lo lavas a mano."},
+  {"scene": "end", "say": "Dreamfold. Link en la bio."}
+ ]
+}

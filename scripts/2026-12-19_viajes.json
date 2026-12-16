@@ -1,0 +1,45 @@
+{
+ "name": "DF_2026-12-19_Viajes",
+ "lang": "es",
+ "theme": "Viajes: avión, tren, autobús nocturno",
+ "caption": "Bus nocturno, tren o avión: la luz del pasillo encendida y tú intentando dormir ✈️ Dreamfold One: antifaz con copas 3D que bloquea la luz y tu audio por Bluetooth en la banda. #viajar #dormirmejor #antifaz #busnocturno #avion",
+ "youtube_title": "Dormir en el bus nocturno (o en el avión) ✈️ #shorts",
+ "tiktok_title": "Dormir en el bus nocturno o en el avión",
+ "segments": [
+  {
+   "scene": "text",
+   "chip": "02:13 · Bus nocturno",
+   "head": "Seis horas de viaje.<br><span class=\"em\">Y la luz encendida.</span>",
+   "size": 96,
+   "say": "Seis horas de viaje en bus nocturno. Y alguien ha dejado la luz encendida."
+  },
+  {
+   "scene": "buds",
+   "chip": "",
+   "head": "Auriculares<br><span class=\"em\">contra la ventanilla.</span>",
+   "say": "Y apoyar la cabeza con los auriculares puestos tampoco ayuda."
+  },
+  {
+   "scene": "main",
+   "head": "Para dormir<br><span class=\"em\">en el camino.</span>",
+   "say": "Para eso está Dreamfold One."
+  },
+  {
+   "scene": "cups",
+   "say": "Las copas 3D bloquean la luz sin apretar los párpados."
+  },
+  {
+   "scene": "speaker",
+   "head": "Tu música,<br><span class=\"em\">sin nada en las orejas.</span>",
+   "say": "Y escuchas tu música o tu podcast por Bluetooth, con los altavoces dentro de la banda."
+  },
+  {
+   "scene": "panel",
+   "say": "Volumen y pausa, en el propio antifaz."
+  },
+  {
+   "scene": "end",
+   "say": "Dreamfold. Link en la bio."
+  }
+ ]
+}
