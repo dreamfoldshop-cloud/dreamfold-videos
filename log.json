@@ -76,5 +76,31 @@
    "tiktok",
    "youtube"
   ]
+ },
+ {
+  "date": "2026-12-19T13:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_2026-12-19_Viajes",
+  "theme": "Viajes: avión, tren, autobús nocturno",
+  "hook": "Seis horas de viaje en bus nocturno. Y alguien ha dejado la luz encendida.",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-19_Viajes.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=-7751261367207310709",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
+ },
+ {
+  "date": "2026-12-19T20:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_2026-12-19_SonidoLluvia",
+  "theme": "Ruido blanco / sonidos de lluvia para dormir",
+  "hook": "¿Eres de lluvia, de ruido blanco o de ventilador para dormir?",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-19_SonidoLluvia.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=6711560874097918917",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
  }
 ]
