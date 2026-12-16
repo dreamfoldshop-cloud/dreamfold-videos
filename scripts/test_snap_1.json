@@ -1,0 +1,14 @@
+{
+ "name": "DF_SNAP_test1",
+ "style": "snap",
+ "seed": 1,
+ "scenes": [
+  {"scene": "lights", "text": "Tu habitación a las 2:00 😩", "dur": 2.6},
+  {"scene": "main", "text": "Vs…", "dur": 1.8},
+  {"scene": "cups", "text": "Copas 3D, cero presión 👀", "dur": 2.4},
+  {"scene": "speaker", "text": "Altavoces en la banda 🎧", "dur": 2.3},
+  {"scene": "panel", "text": "Pausa sin buscar el móvil ⏯️", "dur": 2.2},
+  {"scene": "sleep", "text": "Resultado final 😴", "dur": 2.4},
+  {"scene": "end", "text": "Link en la bio 🌙", "dur": 2.3}
+ ]
+}
