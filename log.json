@@ -102,5 +102,31 @@
    "tiktok",
    "youtube"
   ]
+ },
+ {
+  "date": "2026-12-20T13:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_2026-12-20_Residencia",
+  "theme": "Estudiantes / residencias con compañero con la luz encendida",
+  "hook": "Son las dos de la mañana. Y el flexo de tu compañero sigue encendido.",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-20_Residencia.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=6426613755021379848",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
+ },
+ {
+  "date": "2026-12-20T20:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_2026-12-20_Lavarlo",
+  "theme": "Lavarlo: sacas el módulo y lavas a mano",
+  "hook": "¿Un antifaz con altavoces se puede lavar?",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-20_Lavarlo.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=3984119953903865789",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
  }
 ]
