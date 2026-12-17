@@ -1,0 +1,17 @@
+{
+ "name": "DF_2026-12-20_Lavarlo",
+ "lang": "es",
+ "theme": "Lavarlo: sacas el módulo y lavas a mano",
+ "caption": "Un antifaz con audio… ¿y cómo se lava? 🧼 En Dreamfold One sacas el módulo de audio y lavas el antifaz a mano. Copas 3D, altavoces finos en la banda y Bluetooth desde tu móvil. #antifaz #dormirmejor #rutinadenoche #sueño #limpieza",
+ "youtube_title": "¿Un antifaz con audio se puede lavar? 🧼 #shorts",
+ "tiktok_title": "¿Un antifaz con audio se puede lavar?",
+ "segments": [
+  {"scene": "text", "head": "¿Un antifaz<br>con altavoces…<br><span class=\"em\">se puede lavar?</span>", "size": 104, "say": "¿Un antifaz con altavoces se puede lavar?"},
+  {"scene": "wash", "chip": "Paso 1", "head": "Sacas<br><span class=\"em\">el módulo.</span>", "say": "Sí. Primero sacas el módulo de audio."},
+  {"scene": "text", "chip": "Paso 2", "head": "Lavas el antifaz<br><span class=\"em\">a mano.</span>", "size": 96, "say": "Después lavas el antifaz a mano."},
+  {"scene": "text", "chip": "Paso 3", "head": "Vuelves a poner<br><span class=\"em\">el módulo.</span>", "size": 96, "say": "Y cuando está seco, vuelves a poner el módulo."},
+  {"scene": "cups", "say": "Es Dreamfold One: copas 3D que bloquean la luz, sin presión en los ojos."},
+  {"scene": "speaker", "say": "Con altavoces finos en la banda y audio Bluetooth desde tu móvil."},
+  {"scene": "end", "say": "Dreamfold. Link en la bio."}
+ ]
+}

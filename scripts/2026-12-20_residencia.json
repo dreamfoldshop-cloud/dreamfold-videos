@@ -1,0 +1,17 @@
+{
+ "name": "DF_2026-12-20_Residencia",
+ "lang": "es",
+ "theme": "Estudiantes / residencias con compañero de habitación con la luz encendida",
+ "caption": "Tu compañero de habitación estudia hasta las dos con el flexo encendido 📚 Tú, con Dreamfold One: copas 3D que bloquean la luz y tu audio por Bluetooth desde la banda, sin molestar a nadie. #residencia #erasmus #compañerodepiso #dormirmejor #antifaz",
+ "youtube_title": "Cuando tu compañero estudia con la luz encendida 📚 #shorts",
+ "tiktok_title": "Tu compañero estudia con la luz encendida",
+ "segments": [
+  {"scene": "text", "chip": "Residencia", "head": "Son las dos.<br><span class=\"em\">Su flexo sigue encendido.</span>", "size": 92, "say": "Son las dos de la mañana. Y el flexo de tu compañero sigue encendido."},
+  {"scene": "text", "head": "Mañana tienes clase<br><span class=\"em\">a las ocho.</span>", "size": 96, "say": "Tú mañana tienes clase a las ocho. Y él, examen."},
+  {"scene": "main", "chip": "La solución", "say": "Para eso está Dreamfold One: un antifaz con copas 3D y audio Bluetooth."},
+  {"scene": "cups", "head": "Su luz,<br><span class=\"em\">tu oscuridad.</span>", "say": "Las copas bloquean la luz, sin apretar los párpados."},
+  {"scene": "speaker", "head": "Tu música<br><span class=\"em\">solo para ti.</span>", "say": "Pones tu música o tu podcast en el móvil, y suena desde la banda."},
+  {"scene": "panel", "say": "Y para pausar, los botones están en el antifaz."},
+  {"scene": "end", "say": "Dreamfold. Link en la bio."}
+ ]
+}
