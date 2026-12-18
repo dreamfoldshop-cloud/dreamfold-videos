@@ -1,0 +1,17 @@
+{
+ "name": "DF_2026-12-21_Siesta",
+ "lang": "es",
+ "theme": "Siesta en el sofá / en el trabajo con luz",
+ "caption": "Veinte minutos de siesta… con el sol entrando por la ventana ☀️ Dreamfold One: copas 3D que bloquean la luz sin presionar los párpados, y tu audio por Bluetooth desde la banda. #siesta #dormirmejor #antifaz #descanso #sofá",
+ "youtube_title": "Siesta a oscuras, aunque sea de día ☀️ #shorts",
+ "tiktok_title": "Siesta a oscuras aunque sea de día",
+ "segments": [
+  {"scene": "text", "chip": "15:30", "head": "Solo quería<br><span class=\"em\">una siesta.</span>", "size": 110, "say": "Son las tres y media. Solo querías una siesta corta."},
+  {"scene": "text", "head": "Pero el sol<br>entra por<br><span class=\"em\">la ventana.</span>", "size": 104, "say": "Pero el sol entra por la ventana, y no hay manera."},
+  {"scene": "cups", "chip": "Dreamfold One", "head": "Oscuridad<br><span class=\"em\">a media tarde.</span>", "say": "Con Dreamfold One, las copas 3D bloquean la luz."},
+  {"scene": "text", "chip": "Copas 3D", "head": "Espacio para los ojos.<br><span class=\"em\">Nada aprieta.</span>", "size": 88, "say": "Dejan espacio para los ojos, sin presión en los párpados."},
+  {"scene": "sleep", "say": "Y si quieres algo de música, suena desde la banda, por Bluetooth desde tu móvil."},
+  {"scene": "panel", "say": "Pausa o volumen, con los botones del antifaz."},
+  {"scene": "end", "say": "Dreamfold. Link en la bio."}
+ ]
+}

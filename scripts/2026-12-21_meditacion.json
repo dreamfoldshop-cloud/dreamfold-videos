@@ -1,0 +1,17 @@
+{
+ "name": "DF_2026-12-21_Meditacion",
+ "lang": "es",
+ "theme": "Meditación guiada antes de dormir sin auriculares",
+ "caption": "Tu meditación guiada antes de dormir, sin auriculares en las orejas 🧘 Con Dreamfold One la voz suena desde los altavoces finos de la banda, por Bluetooth desde tu móvil. #meditacion #meditacionguiada #dormirmejor #antifaz #rutinadenoche",
+ "youtube_title": "Meditación guiada sin auriculares 🧘 #shorts",
+ "tiktok_title": "Meditación guiada sin auriculares",
+ "segments": [
+  {"scene": "text", "head": "Respira hondo…<br><span class=\"em\">y quítate<br>los auriculares.</span>", "size": 100, "say": "Respira hondo. Y ahora, quítate los auriculares."},
+  {"scene": "buds", "wobble": true, "chip": "Cada noche", "head": "Meditar con algo<br><span class=\"em\">dentro de la oreja.</span>", "say": "Cuesta relajarse con algo metido dentro de la oreja."},
+  {"scene": "main", "say": "Dreamfold One es un antifaz con audio Bluetooth desde tu móvil."},
+  {"scene": "speaker", "chip": "Tu meditación", "head": "La voz suena<br><span class=\"em\">desde la banda.</span>", "say": "La meditación suena desde los altavoces finos de la banda."},
+  {"scene": "cups", "say": "Y las copas 3D bloquean la luz, sin presión en los ojos."},
+  {"scene": "panel", "say": "¿Ya terminó? Pausa con un botón en el antifaz."},
+  {"scene": "end", "say": "Dreamfold. Link en la bio."}
+ ]
+}
