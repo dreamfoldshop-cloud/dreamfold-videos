@@ -1,0 +1,91 @@
+{
+ "name": "DF_2026-12-20_DeLadoPro",
+ "lang": "es",
+ "date": "2026-12-20T20:00",
+ "theme": "Dormir de lado con auriculares: se clavan, se caen entre las sábanas",
+ "caption": "¿Duermes de lado con auriculares? 😩 Dreamfold One lleva altavoces finos dentro de la banda, con audio por Bluetooth desde tu móvil, y copas 3D que bloquean la luz. #dormirdelado #auriculares #dormirmejor #antifaz #podcast",
+ "tiktok_title": "Dormir de lado sin auriculares",
+ "youtube_title": "Dormir de lado sin auriculares 🎧 #shorts",
+ "track": "assets/music/xmas_merry_upbeat_soulfuljamtracks.mp3",
+ "trackDrop": 21.46,
+ "scenes": [
+  {
+   "type": "lights",
+   "text": "¿Auriculares para dormir *de lado*? 😩",
+   "dur": 2.5,
+   "capY": 900,
+   "tag": "PROBLEMA",
+   "tagColor": "red",
+   "hook": true
+  },
+  {
+   "type": "photo",
+   "img": "ai_side",
+   "text": "Solución: altavoces finos *en la banda*",
+   "dur": 2.5,
+   "capY": 1350,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "tag": "SOLUCIÓN",
+   "tagColor": "green",
+   "drop": true
+  },
+  {
+   "type": "photo",
+   "img": "ai_panel",
+   "text": "Pausa y volumen *en el antifaz*",
+   "dur": 2.5,
+   "capY": 280,
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "focus": [
+    0.42,
+    0.52
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_pov",
+   "text": "Copas 3D: *sin presión* en los ojos",
+   "dur": 2.5,
+   "capY": 300,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_couple",
+   "text": "Y *bloquea la luz* 🌙",
+   "dur": 2.5,
+   "capY": 300,
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 2.5,
+   "cta": "Link en la bio",
+   "sub": ""
+  }
+ ]
+}

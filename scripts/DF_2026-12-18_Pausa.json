@@ -1,0 +1,91 @@
+{
+ "name": "DF_2026-12-18_Pausa",
+ "lang": "es",
+ "date": "2026-12-18T20:00",
+ "theme": "Controles en el antifaz: pausar sin buscar el móvil a oscuras",
+ "caption": "Medio dormido y buscando el móvil a oscuras para pausar 🙃 Con Dreamfold One, la pausa y el volumen están en el antifaz. #dormirmejor #antifaz #podcast #rutinadenoche #sueño",
+ "tiktok_title": "Pausa sin buscar el móvil a oscuras",
+ "youtube_title": "Pausa sin buscar el móvil a oscuras 🌙 #shorts",
+ "track": "assets/music/xmas_upbeat_themountain.mp3",
+ "trackDrop": 23.65,
+ "scenes": [
+  {
+   "type": "lights",
+   "text": "Medio dormido… y buscando el *móvil* a oscuras 😩",
+   "dur": 2.5,
+   "capY": 900,
+   "tag": "PROBLEMA",
+   "tagColor": "red",
+   "hook": true
+  },
+  {
+   "type": "photo",
+   "img": "ai_pov",
+   "text": "Solución: botones *en el antifaz*",
+   "dur": 2.5,
+   "capY": 300,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "tag": "SOLUCIÓN",
+   "tagColor": "green",
+   "drop": true
+  },
+  {
+   "type": "photo",
+   "img": "ai_panel",
+   "text": "*Pausa* con un toque ⏯️",
+   "dur": 2.5,
+   "capY": 280,
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "focus": [
+    0.42,
+    0.52
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_side",
+   "text": "Y sigues *a oscuras* 😴",
+   "dur": 2.5,
+   "capY": 1350,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_couple",
+   "text": "Sin despertar a *nadie*",
+   "dur": 2.5,
+   "capY": 300,
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 2.5,
+   "cta": "Link en la bio",
+   "sub": ""
+  }
+ ]
+}

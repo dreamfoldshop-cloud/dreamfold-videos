@@ -1,0 +1,91 @@
+{
+ "name": "DF_2026-12-19_ViajesPro",
+ "lang": "es",
+ "date": "2026-12-19T13:00",
+ "theme": "Viajes: avión, tren, autobús nocturno",
+ "caption": "Bus nocturno, tren o avión: la luz encendida y tú intentando dormir ✈️ Dreamfold One: copas 3D que bloquean la luz y tu audio por Bluetooth desde la banda. #viajar #avion #dormirmejor #antifaz #busnocturno",
+ "tiktok_title": "Dormir en el avión con la luz encendida",
+ "youtube_title": "Dormir en el avión con la luz encendida ✈️ #shorts",
+ "track": "assets/music/xmas_future_bass_alexmorgan.mp3",
+ "trackDrop": 64.03,
+ "scenes": [
+  {
+   "type": "lights",
+   "text": "Avión, tren, bus… y las luces *encendidas* ✈️",
+   "dur": 2.5,
+   "capY": 900,
+   "tag": "PROBLEMA",
+   "tagColor": "red",
+   "hook": true
+  },
+  {
+   "type": "photo",
+   "img": "ai_plane",
+   "text": "Solución: Dreamfold One 😴",
+   "dur": 2.5,
+   "capY": 1350,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "tag": "SOLUCIÓN",
+   "tagColor": "green",
+   "drop": true
+  },
+  {
+   "type": "photo",
+   "img": "ai_pov",
+   "text": "Copas 3D: *cero presión* en los ojos",
+   "dur": 2.5,
+   "capY": 300,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_panel",
+   "text": "Tu música *desde la banda* 🎧",
+   "dur": 2.5,
+   "capY": 280,
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "focus": [
+    0.42,
+    0.52
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_side",
+   "text": "Y en casa, *igual* de oscuro",
+   "dur": 2.5,
+   "capY": 1350,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 2.5,
+   "cta": "Link en la bio",
+   "sub": ""
+  }
+ ]
+}

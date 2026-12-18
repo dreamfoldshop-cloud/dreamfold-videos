@@ -1,0 +1,101 @@
+{
+ "name": "DF_2026-12-21_RegaloPro",
+ "lang": "es",
+ "date": "2026-12-21T13:00",
+ "theme": "Regalo de Navidad (solo hasta el 25 dic 2026)",
+ "caption": "¿Buscas regalo para alguien que duerme con luz o con el móvil sonando? 🎁 Dreamfold One: antifaz con copas 3D y audio por Bluetooth desde la banda. Link en la bio. #regalodenavidad #ideasderegalo #navidad #antifaz #dormirmejor",
+ "tiktok_title": "Idea de regalo de Navidad",
+ "youtube_title": "Idea de regalo de Navidad 🎁 #shorts",
+ "track": "assets/music/xmas_once_upon_bombinsound.mp3",
+ "trackDrop": 73.78,
+ "scenes": [
+  {
+   "type": "photo",
+   "img": "ai_reader",
+   "text": "¿Regalo para quien *duerme con luz*? 🎁",
+   "dur": 2.5,
+   "capY": 1250,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "tag": "PROBLEMA",
+   "tagColor": "red",
+   "mood": "problem",
+   "hook": true
+  },
+  {
+   "type": "photo",
+   "img": "ai_gift",
+   "text": "Solución: Dreamfold One 🎁",
+   "dur": 2.5,
+   "capY": 240,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.4,
+    0.7
+   ],
+   "tag": "SOLUCIÓN",
+   "tagColor": "green",
+   "drop": true
+  },
+  {
+   "type": "photo",
+   "img": "ai_pov",
+   "text": "Copas 3D: *cero presión*",
+   "dur": 2.5,
+   "capY": 300,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_panel",
+   "text": "Su música *en el antifaz* 🎧",
+   "dur": 2.5,
+   "capY": 280,
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "focus": [
+    0.42,
+    0.52
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_side",
+   "text": "Para dormir *a oscuras* 😴",
+   "dur": 2.5,
+   "capY": 1350,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 2.5,
+   "cta": "Link en la bio",
+   "sub": ""
+  }
+ ]
+}
