@@ -1,0 +1,127 @@
+// "Pro" ad style: hook in 1s, handheld camera feel, beat-synced whip cuts, word-by-word bold captions,
+// offer card (price + packs) and pulsing CTA. Original music + SFX from music_pro.py.
+// Usage: node pipeline/render_pro.js <script.json> <out.mp4>
+// script.json: {"name","seed","scenes":[
+//   {"type":"photo","img":"ai_couple","text":"¿Tu pareja lee con la luz *encendida*?","dur":2.5,"capY":1380,"zoom":[1.0,1.15],"focus":[0.6,0.3],"hook":true},
+//   {"type":"cut","img":"cups","text":"…","dur":2},
+//   {"type":"offer","dur":3,"price":"49 €","rows":["2 por 80 €","3 por 105 €"],"note":"Envío gratis con seguimiento","text":"…"},
+//   {"type":"end","dur":2.5,"cta":"Compra ahora","sub":"Link en la bio"}]}
+// Words wrapped in *asterisks* are highlighted.
+const { chromium } = require('playwright');
+const fs = require('fs');
+const path = require('path');
+const { execFileSync } = require('child_process');
+
+const ROOT = path.resolve(__dirname, '..');
+const S = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+const out = process.argv[3];
+const work = path.join(ROOT, 'work', S.name); fs.mkdirSync(work, { recursive: true });
+const FPS = 30;
+const font = fs.readFileSync(ROOT + '/assets/Geist-Variable.woff2').toString('base64');
+const b64 = f => 'data:image/' + (f.endsWith('png') ? 'png' : 'jpeg') + ';base64,' + fs.readFileSync(f).toString('base64');
+const img = n => { const c = `${ROOT}/assets/img/${n}_cut.png`; return fs.existsSync(c) ? b64(c) : b64(`${ROOT}/assets/img/${n}_full.jpg`); };
+const MARK = `<svg width="170" height="119" viewBox="0 0 100 70"><defs><linearGradient id="s" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#C5CAD2"/><stop offset="1" stop-color="#7D838D"/></linearGradient></defs><path d="M6 22 A44 44 0 0 0 94 22 A50 26 0 0 1 6 22 Z" fill="url(#s)"/><circle cx="50" cy="8" r="3.6" fill="#FF5B36"/></svg>`;
+
+let t0 = 0;
+const scenes = S.scenes.map((s, i) => { const r = { ...s, i, a: t0, b: t0 + s.dur }; t0 += s.dur; return r; });
+const TOTAL = t0;
+const esc = x => x.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const words = txt => { let on = false; return (txt || '').split(' ').filter(Boolean).map(w => {
+  const st = w.startsWith('*'); if (st) on = true; const hi = on; if (w.replace(/[^*]/g, '').length % 2 === 1 ? !st : w.lastIndexOf('*') > 0) on = false;
+  return `<span class="w${hi ? ' hi' : ''}">${esc(w.replace(/\*/g, ''))}</span>`; }).join(' '); };
+
+function layer(s) {
+  let inner = '';
+  if (s.type === 'photo') inner = `<img class="ph" src="${img(s.img)}"><div class="vig"></div>`;
+  else if (s.type === 'cut') inner = `<div class="dark"></div><div class="glowbg"></div><img class="cutimg" src="${img(s.img)}">`;
+  else if (s.type === 'offer') inner = `<div class="dark"></div><div class="glowbg"></div><img class="offimg" src="${img(s.img || 'main')}">
+    <div class="offer"><div class="price">${esc(s.price)}</div>${(s.rows || []).map((r, k) => `<div class="row" data-k="${k}">${esc(r)}</div>`).join('')}
+    <div class="note">${esc(s.note || '')}</div></div>`;
+  else if (s.type === 'end') inner = `<div class="dark"></div><div class="glow"></div><div class="endc">${MARK}<div class="brand">dreamfold</div>
+    <div class="btn">${esc(s.cta)} <span>→</span></div><div class="sub">${esc(s.sub || '')}</div></div>`;
+  const cap = s.text ? `<div class="cap${s.hook ? ' hook' : ''}" style="top:${s.capY || 300}px">${words(s.text)}</div>` : '';
+  return `<div class="layer" id="S${s.i}"><div class="cam">${inner}</div>${cap}</div>`;
+}
+
+const CSS = `
+@font-face{font-family:G;src:url(data:font/woff2;base64,${font}) format('woff2');font-weight:100 900}
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#07080A;font-family:G,'Noto Color Emoji'}
+.layer{position:absolute;inset:0;opacity:0;overflow:hidden}
+.cam{position:absolute;inset:0;will-change:transform,filter}
+.ph{position:absolute;left:50%;top:50%;height:1920px;width:auto;max-width:none;transform:translate(-50%,-50%);filter:contrast(1.06) saturate(1.05)}
+.vig{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 50%,transparent 55%,rgba(0,0,0,.45) 100%)}
+.dark{position:absolute;inset:0;background:radial-gradient(110% 70% at 50% 45%,#1b1f27 0,#07080A 75%)}
+.glowbg{position:absolute;left:50%;top:50%;width:1300px;height:1000px;margin:-500px 0 0 -650px;border-radius:50%;background:radial-gradient(ellipse,#FF5B3633 0,#C5CAD214 38%,transparent 70%)}
+.cutimg{position:absolute;left:50%;top:52%;width:980px;transform:translate(-50%,-50%);filter:drop-shadow(0 50px 90px #000) brightness(1.15)}
+.offimg{position:absolute;left:50%;top:30%;width:860px;transform:translate(-50%,-50%);filter:drop-shadow(0 40px 80px #000) brightness(1.1)}
+.offer{position:absolute;left:0;right:0;top:860px;text-align:center;color:#fff}
+.price{font-size:230px;font-weight:800;letter-spacing:-.05em;line-height:1;color:#fff}
+.row{display:inline-block;margin:26px 12px 0;padding:18px 34px;border-radius:999px;background:#ffffff14;border:2px solid #ffffff33;font-size:52px;font-weight:600;opacity:0}
+.note{margin-top:40px;font-size:46px;font-weight:500;color:#C5CAD2;opacity:0}
+.glow{position:absolute;left:50%;top:45%;width:1000px;height:1000px;margin:-500px;border-radius:50%;background:radial-gradient(circle,#FF5B362e 0,transparent 60%)}
+.endc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;padding-bottom:200px}
+.brand{color:#E9ECF0;font-size:104px;font-weight:400;letter-spacing:-.04em}
+.btn{margin-top:50px;background:#FF5B36;color:#fff;font-size:62px;font-weight:700;padding:34px 70px;border-radius:999px;box-shadow:0 20px 60px #FF5B3666}
+.btn span{display:inline-block}
+.sub{color:#C5CAD2;font-size:44px;font-weight:500}
+.cap{position:absolute;left:70px;right:150px;text-align:center;color:#fff;font-size:76px;font-weight:800;letter-spacing:-.015em;line-height:1.12;
+ -webkit-text-stroke:12px #000;paint-order:stroke fill;text-shadow:0 6px 24px rgba(0,0,0,.45)}
+.cap.hook{font-size:92px;left:60px;right:60px}
+.w{display:inline-block;opacity:0;transform-origin:50% 70%}
+.w.hi{color:#FFC93C}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+`;
+
+const JS = `
+const SC=${JSON.stringify(scenes.map(({ i, a, b, type, zoom, focus, hook }) => ({ i, a, b, type, zoom, focus, hook })))};
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)); const eo=x=>1-Math.pow(1-clamp(x),3);
+const back=x=>{x=clamp(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
+window.draw=t=>{
+  const cur=SC.find(s=>t>=s.a&&t<s.b)||SC[SC.length-1];
+  SC.forEach(s=>{const el=document.getElementById('S'+s.i); el.style.opacity=s===cur?1:0;});
+  const s=cur, el=document.getElementById('S'+s.i), lt=t-s.a, p=lt/(s.b-s.a), cam=el.querySelector('.cam');
+  // handheld shake (smooth sum of sines)
+  const sx=6*Math.sin(t*2.3+s.i)+3*Math.sin(t*5.1), sy=5*Math.sin(t*1.9+2*s.i)+2.5*Math.sin(t*4.4), rot=0.35*Math.sin(t*1.7+s.i);
+  // whip-in: first 0.2s blur + slide + overshoot zoom
+  const w=1-eo(lt/0.22), dir=(s.i%2?1:-1);
+  const z0=(s.zoom||[1.0,1.12])[0], z1=(s.zoom||[1.0,1.12])[1], z=z0+(z1-z0)*eo(p*0.9) + 0.12*w;
+  const f=s.focus||[0.5,0.45];
+  cam.style.transformOrigin=(f[0]*100)+'% '+(f[1]*100)+'%';
+  cam.style.transform='translate('+(sx+dir*w*160)+'px,'+(sy)+'px) rotate('+rot+'deg) scale('+z+')';
+  cam.style.filter=w>0.02?'blur('+(w*14)+'px)':'none';
+  // word-by-word captions
+  el.querySelectorAll('.w').forEach((wd,k)=>{const q=(lt-0.12-k*0.11)/0.16; wd.style.opacity=clamp(q*3); wd.style.transform='scale('+(q<=0?0.6:0.6+0.4*back(q))+')';});
+  // offer reveal
+  if(s.type==='offer'){const pr=el.querySelector('.price'); const q=(lt-0.05)/0.3; pr.style.transform='scale('+(0.5+0.5*back(q))+')'; pr.style.opacity=clamp(q*3);
+    el.querySelectorAll('.row').forEach(r=>{const k=+r.dataset.k, q2=(lt-0.55-k*0.25)/0.25; r.style.opacity=clamp(q2*2); r.style.transform='translateY('+(1-eo(q2))*40+'px)';});
+    const nt=el.querySelector('.note'); const q3=(lt-1.2)/0.3; nt.style.opacity=clamp(q3);
+    const oi=el.querySelector('.offimg'); oi.style.transform='translate(-50%,-50%) rotate('+(-4+8*p)+'deg) scale('+(0.95+0.08*p)+')';}
+  if(s.type==='cut'){const ci=el.querySelector('.cutimg'); ci.style.transform='translate(-50%,-50%) rotate('+(-3+6*p)+'deg) scale('+(0.92+0.12*p)+')';}
+  if(s.type==='end'){const b=el.querySelector('.btn'); const q=(lt-0.35)/0.3; b.style.opacity=clamp(q*3); b.style.transform='scale('+((0.6+0.4*back(q))*(1+0.04*Math.max(0,Math.sin((lt-0.7)*Math.PI*4))))+')';
+    b.querySelector('span').style.transform='translateX('+(10*Math.sin(lt*Math.PI*4))+'px)';}
+  // white flash on hook start and offer
+  const fl=document.getElementById('flash'); let fo=0;
+  if(s.hook) fo=Math.max(fo,1-clamp(lt/0.18)); if(s.type==='offer') fo=Math.max(fo,0.85*(1-clamp(lt/0.2)));
+  fl.style.opacity=fo;
+};`;
+
+(async () => {
+  const b = await chromium.launch();
+  const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
+  await p.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>${CSS}</style></head><body>${scenes.map(layer).join('')}<div class="flash" id="flash"></div><script>${JS}</script></body></html>`, { waitUntil: 'load' });
+  await p.evaluate(() => document.fonts.ready);
+  const dir = path.join(work, 'frames'); fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir);
+  const N = Math.ceil(TOTAL * FPS);
+  for (let i = 0; i < N; i++) { await p.evaluate(t => window.draw(t), i / FPS); await p.screenshot({ path: `${dir}/f${String(i).padStart(4, '0')}.jpg`, type: 'jpeg', quality: 92 }); }
+  await b.close();
+  const music = path.join(work, 'music.wav');
+  const cuts = scenes.slice(1).map(s => s.a.toFixed(3)).join(',');
+  const offer = scenes.find(s => s.type === 'offer');
+  execFileSync('python3', ['-W', 'ignore', path.join(__dirname, 'music_pro.py'), String(TOTAL), music, cuts, String(offer ? offer.a : TOTAL - 3), String(S.seed || 1)]);
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', `${dir}/f%04d.jpg`, '-i', music,
+    '-af', 'loudnorm=I=-14:TP=-1.0:LRA=9,aresample=44100', '-c:v', 'libx264', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-crf', '18', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out]);
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', out, '-vf', `fps=${14 / TOTAL},scale=216:-1,tile=14x1`, '-frames:v', '1', path.join(work, 'sheet.png')]);
+  fs.rmSync(dir, { recursive: true, force: true });
+  console.log('done', out, TOTAL.toFixed(1) + 's');
+})();
