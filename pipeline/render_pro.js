@@ -37,10 +37,13 @@ function layer(s) {
   else if (s.type === 'offer') inner = `<div class="dark"></div><div class="glowbg"></div><img class="offimg" src="${img(s.img || 'main')}">
     <div class="offer"><div class="price">${esc(s.price)}</div>${(s.rows || []).map((r, k) => `<div class="row" data-k="${k}">${esc(r)}</div>`).join('')}
     <div class="note">${esc(s.note || '')}</div></div>`;
+  else if (s.type === 'lights') inner = `<div class="room"></div>` + [[820, 640, '#FFC46B', 300], [700, 1180, '#6BD1FF', 140], [230, 1020, '#FF3B30', 120], [300, 560, '#E9ECF0', 220], [560, 330, '#FFE2B0', 380], [880, 1500, '#9BE7FF', 160]]
+      .map(([x, y, c, z], k) => `<div class="L" data-k="${k}" style="left:${x}px;top:${y}px;width:${z}px;height:${z}px;margin:${-z / 2}px;background:radial-gradient(circle,${c} 0,${c} 14%,${c}66 26%,${c}22 46%,transparent 70%)"></div>`).join('');
   else if (s.type === 'end') inner = `<div class="dark"></div><div class="glow"></div><div class="endc">${MARK}<div class="brand">dreamfold</div>
     <div class="btn">${esc(s.cta)} <span>→</span></div><div class="sub">${esc(s.sub || '')}</div></div>`;
+  const tag = s.tag ? `<div class="tag ${s.tagColor || 'red'}">${esc(s.tag)}</div>` : '';
   const cap = s.text ? `<div class="cap${s.hook ? ' hook' : ''}" style="top:${s.capY || 300}px">${words(s.text)}</div>` : '';
-  return `<div class="layer" id="S${s.i}"><div class="cam">${inner}</div>${cap}</div>`;
+  return `<div class="layer" id="S${s.i}"><div class="cam${s.mood === 'problem' ? ' cold' : ''}">${inner}</div>${tag}${cap}</div>`;
 }
 
 const CSS = `
@@ -70,11 +73,16 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#07080A;font-fam
 .cap.hook{font-size:92px;left:60px;right:60px}
 .w{display:inline-block;opacity:0;transform-origin:50% 70%}
 .w.hi{color:#FFC93C}
+.room{position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 80%,#1a1d24 0,#07080A 70%)}
+.L{position:absolute;border-radius:50%;filter:blur(2px)}
+.cold .ph{filter:saturate(.45) brightness(.8) contrast(1.1)}
+.tag{position:absolute;left:50%;top:150px;transform:translateX(-50%);padding:14px 34px;border-radius:14px;font-size:44px;font-weight:800;letter-spacing:.08em;color:#fff}
+.tag.red{background:#E5372B}.tag.green{background:#1FA45B}
 .flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
 `;
 
 const JS = `
-const SC=${JSON.stringify(scenes.map(({ i, a, b, type, zoom, focus, hook }) => ({ i, a, b, type, zoom, focus, hook })))};
+const SC=${JSON.stringify(scenes.map(({ i, a, b, type, zoom, focus, hook, drop }) => ({ i, a, b, type, zoom, focus, hook, drop })))};
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)); const eo=x=>1-Math.pow(1-clamp(x),3);
 const back=x=>{x=clamp(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
 window.draw=t=>{
@@ -102,7 +110,8 @@ window.draw=t=>{
     b.querySelector('span').style.transform='translateX('+(10*Math.sin(lt*Math.PI*4))+'px)';}
   // white flash on hook start and offer
   const fl=document.getElementById('flash'); let fo=0;
-  if(s.hook) fo=Math.max(fo,1-clamp(lt/0.18)); if(s.type==='offer'||s.type==='end') fo=Math.max(fo,0.85*(1-clamp(lt/0.2)));
+  if(s.type==='lights') el.querySelectorAll('.L').forEach(l=>{const k=+l.dataset.k; l.style.opacity=clamp((lt-k*0.15)/0.12)*(0.8+0.2*Math.sin(t*7+k*2));});
+  if(s.hook||s.drop) fo=Math.max(fo,1-clamp(lt/0.18)); if(s.type==='offer'||s.type==='end') fo=Math.max(fo,0.85*(1-clamp(lt/0.2)));
   fl.style.opacity=fo;
 };`;
 
@@ -118,7 +127,9 @@ window.draw=t=>{
   const music = path.join(work, 'music.wav');
   const cuts = scenes.slice(1).map(s => s.a.toFixed(3)).join(',');
   const offer = scenes.find(s => s.type === 'offer') || scenes.find(s => s.type === 'end');
-  execFileSync('python3', ['-W', 'ignore', path.join(__dirname, 'music_pro.py'), String(TOTAL), music, cuts, String(offer ? offer.a : TOTAL - 3), String(S.seed || 1)].concat(S.music === false ? ['sfx'] : []));
+  const drop = scenes.find(s => s.drop);
+  if (S.music === 'xmas') execFileSync('python3', ['-W', 'ignore', path.join(__dirname, 'music_xmas.py'), String(TOTAL), music, cuts, String(drop ? drop.a : 0)]);
+  else execFileSync('python3', ['-W', 'ignore', path.join(__dirname, 'music_pro.py'), String(TOTAL), music, cuts, String(offer ? offer.a : TOTAL - 3), String(S.seed || 1)].concat(S.music === false ? ['sfx'] : []));
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', `${dir}/f%04d.jpg`, '-i', music,
     '-af', 'loudnorm=I=-14:TP=-1.0:LRA=9,aresample=44100', '-c:v', 'libx264', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-crf', '18', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out]);
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', out, '-vf', `fps=${14 / TOTAL},scale=216:-1,tile=14x1`, '-frames:v', '1', path.join(work, 'sheet.png')]);
