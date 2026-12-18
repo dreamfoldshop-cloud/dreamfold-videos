@@ -1,0 +1,54 @@
+{
+ "name": "DF_AD_IA_fotos_PT",
+ "style": "snap",
+ "seed": 3,
+ "scenes": [
+  {
+   "scene": "ai_couple",
+   "text": "Luz acesa à meia-noite 😩",
+   "dur": 2.6,
+   "capY": 1450
+  },
+  {
+   "scene": "ai_pov",
+   "text": "Apresento-te a Dreamfold One 👀",
+   "dur": 2.0,
+   "capY": 300
+  },
+  {
+   "scene": "cups",
+   "text": "Copas 3D, sem pressão nos olhos",
+   "dur": 2.3,
+   "capY": 560
+  },
+  {
+   "scene": "ai_panel",
+   "text": "Pausa e volume na máscara ⏯️",
+   "dur": 2.3,
+   "capY": 250
+  },
+  {
+   "scene": "ai_side",
+   "text": "Colunas finas na fita 🎧",
+   "dur": 2.3,
+   "capY": 1500
+  },
+  {
+   "scene": "ai_plane",
+   "text": "Também para viajar ✈️",
+   "dur": 2.1,
+   "capY": 1500
+  },
+  {
+   "scene": "ai_gift",
+   "text": "Ideia de presente 🎁 49 €",
+   "dur": 2.4,
+   "capY": 180
+  },
+  {
+   "scene": "end",
+   "text": "Portes grátis · Link na bio",
+   "dur": 2.6
+  }
+ ]
+}

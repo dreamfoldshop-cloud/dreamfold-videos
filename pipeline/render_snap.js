@@ -56,7 +56,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0A0B0D;font-fam
 `;
 
 const JS = `
-const SC=${JSON.stringify(scenes.map(({ i, a, b, scene, text }) => ({ i, a, b, scene, text })))};
+const SC=${JSON.stringify(scenes.map(({ i, a, b, scene, text, capY }) => ({ i, a, b, scene, text, capY })))};
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)); const ease=x=>1-Math.pow(1-clamp(x),3);
 window.draw=t=>{
   const cur=SC.find(s=>t>=s.a&&t<s.b)||SC[SC.length-1];
@@ -71,7 +71,7 @@ window.draw=t=>{
   });
   const cap=document.getElementById('cap'); cap.textContent=cur.text||''; const q=ease((t-cur.a)/0.18);
   cap.style.opacity=q; cap.style.transform='translateY('+(1-q)*12+'px)';
-  if(cur.scene==='end') cap.style.top='1260px'; else cap.style.top='560px';
+  cap.style.top=(cur.capY||(cur.scene==='end'?1260:560))+'px';
 };`;
 
 (async () => {
