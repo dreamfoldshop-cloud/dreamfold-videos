@@ -1,0 +1,2 @@
+{"profile":"gid://shopify/DeliveryProfile/153031704906","locationGroup":"gid://shopify/DeliveryLocationGroup/155253965130","zone":{"id":"gid://shopify/DeliveryZone/738693316938","name":"Domestic","countries":["PT"]},
+ "method":{"id":"gid://shopify/DeliveryMethodDefinition/1532438413642","name":"Padrão","rates":[{"price":"5.99 EUR","condition":"total < 45 EUR"},{"price":"0.00 EUR","condition":"total >= 45 EUR"}]}}
