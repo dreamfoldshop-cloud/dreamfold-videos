@@ -175,5 +175,35 @@
    "youtube"
   ],
   "note": "replaced old voice-style video in this slot on 2026-12-18"
+ },
+ {
+  "date": "2026-12-19T17:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_META_C_ES",
+  "style": "ugc-toptext",
+  "theme": "Pareja lee con la luz encendida (formato 'no le enseñes esto a…')",
+  "hook": "No le enseñes esto a quien duerme con la luz encendida… 🤯",
+  "track": "assets/music/xmas_upbeat_themountain.mp3",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_META_C_ES.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=6042772658632016964",
+  "providers": [
+   "tiktok"
+  ],
+  "note": "extra 17:00 slot requested by owner; TikTok only"
+ },
+ {
+  "date": "2026-12-20T17:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_META_C_PT",
+  "style": "ugc-toptext",
+  "theme": "Pareja lee con la luz encendida (formato 'no le enseñes esto a…')",
+  "hook": "Não mostres isto a quem dorme com a luz acesa… 🤯",
+  "track": "assets/music/xmas_upbeat_themountain.mp3",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_META_C_PT.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=-254088026927906730",
+  "providers": [
+   "tiktok"
+  ],
+  "note": "extra 17:00 slot requested by owner; TikTok only"
  }
 ]
