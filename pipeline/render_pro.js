@@ -128,7 +128,15 @@ window.draw=t=>{
   const cuts = scenes.slice(1).map(s => s.a.toFixed(3)).join(',');
   const offer = scenes.find(s => s.type === 'offer') || scenes.find(s => s.type === 'end');
   const drop = scenes.find(s => s.drop);
-  if (S.music === 'xmas') execFileSync('python3', ['-W', 'ignore', path.join(__dirname, 'music_xmas.py'), String(TOTAL), music, cuts, String(drop ? drop.a : 0)]);
+  if (S.track) {
+    // real licensed track from assets/music (see assets/music/LICENSES.md) + SFX layer
+    const sfx = path.join(work, 'sfx.wav');
+    execFileSync('python3', ['-W', 'ignore', path.join(__dirname, 'music_pro.py'), String(TOTAL), sfx, cuts, String(drop ? drop.a : TOTAL - 2.5), '1', 'sfx']);
+    const tr = path.join(ROOT, S.track), ss = String(S.trackStart || 0);
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', ss, '-t', String(TOTAL), '-i', tr, '-i', sfx, '-filter_complex',
+      `[0:a]aresample=44100,afade=t=in:d=0.05,afade=t=out:st=${(TOTAL - 0.9).toFixed(2)}:d=0.9,volume=0.9[m];[1:a]volume=0.55[x];[m][x]amix=inputs=2:normalize=0[o]`,
+      '-map', '[o]', '-ac', '2', music]);
+  } else if (S.music === 'xmas') execFileSync('python3', ['-W', 'ignore', path.join(__dirname, 'music_xmas.py'), String(TOTAL), music, cuts, String(drop ? drop.a : 0)]);
   else execFileSync('python3', ['-W', 'ignore', path.join(__dirname, 'music_pro.py'), String(TOTAL), music, cuts, String(offer ? offer.a : TOTAL - 3), String(S.seed || 1)].concat(S.music === false ? ['sfx'] : []));
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', `${dir}/f%04d.jpg`, '-i', music,
     '-af', 'loudnorm=I=-14:TP=-1.0:LRA=9,aresample=44100', '-c:v', 'libx264', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-crf', '18', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out]);
