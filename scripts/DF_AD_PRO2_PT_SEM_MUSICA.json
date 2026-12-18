@@ -1,0 +1,104 @@
+{
+ "name": "DF_AD_PRO2_PT_SEM_MUSICA",
+ "seed": 2,
+ "music": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "img": "ai_couple",
+   "text": "O teu par lê com a luz *acesa*?",
+   "dur": 2.5,
+   "capY": 1280,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "hook": true
+  },
+  {
+   "type": "photo",
+   "img": "ai_pov",
+   "text": "Apresento-te a *Dreamfold One* 👀",
+   "dur": 2.0,
+   "capY": 300,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_panel",
+   "text": "Pausa e volume *sem tocar no telemóvel*",
+   "dur": 2.0,
+   "capY": 280,
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "focus": [
+    0.42,
+    0.52
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_side",
+   "text": "Copas 3D: *zero pressão* nos olhos",
+   "dur": 2.0,
+   "capY": 1350,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_plane",
+   "text": "Com *música* em casa ou em viagem ✈️",
+   "dur": 2.0,
+   "capY": 1350,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_gift",
+   "text": "Ideia de *presente* 🎁",
+   "dur": 2.0,
+   "capY": 230,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.4,
+    0.7
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 2.5,
+   "cta": "Link na bio",
+   "sub": ""
+  }
+ ]
+}

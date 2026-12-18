@@ -1,5 +1,5 @@
 # Original upbeat ad track + SFX (pure synthesis, royalty-free).
-# Usage: python3 pipeline/music_pro.py <seconds> <out.wav> <cuts_csv> <riser_at> [seed]
+# Usage: python3 pipeline/music_pro.py <seconds> <out.wav> <cuts_csv> <riser_at> [seed] [sfx]
 #   cuts_csv: comma-separated cut times (s) -> whoosh on each; riser_at: time of offer reveal (riser before, impact on it)
 import sys, wave
 import numpy as np
@@ -7,6 +7,7 @@ import numpy as np
 dur = float(sys.argv[1]); out = sys.argv[2]
 cuts = [float(x) for x in sys.argv[3].split(',') if x]
 riser_at = float(sys.argv[4]); seed = int(sys.argv[5]) if len(sys.argv) > 5 else 1
+sfx_only = len(sys.argv) > 6 and sys.argv[6] == 'sfx'  # no music bed: user adds a licensed trending sound in-app
 rng = np.random.default_rng(seed)
 sr = 44100; n = int(sr * dur); T = np.arange(n) / sr
 bpm = 120; beat = 60 / bpm; bar = beat * 4
@@ -68,6 +69,7 @@ for k in range(int(dur / beat) + 1):
             sig = (np.sin(2 * np.pi * f * tt) + 0.4 * np.sin(4 * np.pi * f * tt) + 0.15 * np.sin(6 * np.pi * f * tt)) * np.exp(-tt * 18)
             add((t0 + q * beat / 4) * sr, sig, 0.045)
 
+if sfx_only: mix[:] = 0
 # hook impact at 0
 L = int(0.8 * sr); tt = np.arange(L) / sr
 add(0, np.sin(2 * np.pi * (38 * tt + 120 / 15 * (1 - np.exp(-tt * 15)))) * np.exp(-tt * 4), 0.6)

@@ -102,7 +102,7 @@ window.draw=t=>{
     b.querySelector('span').style.transform='translateX('+(10*Math.sin(lt*Math.PI*4))+'px)';}
   // white flash on hook start and offer
   const fl=document.getElementById('flash'); let fo=0;
-  if(s.hook) fo=Math.max(fo,1-clamp(lt/0.18)); if(s.type==='offer') fo=Math.max(fo,0.85*(1-clamp(lt/0.2)));
+  if(s.hook) fo=Math.max(fo,1-clamp(lt/0.18)); if(s.type==='offer'||s.type==='end') fo=Math.max(fo,0.85*(1-clamp(lt/0.2)));
   fl.style.opacity=fo;
 };`;
 
@@ -117,8 +117,8 @@ window.draw=t=>{
   await b.close();
   const music = path.join(work, 'music.wav');
   const cuts = scenes.slice(1).map(s => s.a.toFixed(3)).join(',');
-  const offer = scenes.find(s => s.type === 'offer');
-  execFileSync('python3', ['-W', 'ignore', path.join(__dirname, 'music_pro.py'), String(TOTAL), music, cuts, String(offer ? offer.a : TOTAL - 3), String(S.seed || 1)]);
+  const offer = scenes.find(s => s.type === 'offer') || scenes.find(s => s.type === 'end');
+  execFileSync('python3', ['-W', 'ignore', path.join(__dirname, 'music_pro.py'), String(TOTAL), music, cuts, String(offer ? offer.a : TOTAL - 3), String(S.seed || 1)].concat(S.music === false ? ['sfx'] : []));
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', `${dir}/f%04d.jpg`, '-i', music,
     '-af', 'loudnorm=I=-14:TP=-1.0:LRA=9,aresample=44100', '-c:v', 'libx264', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-crf', '18', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out]);
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', out, '-vf', `fps=${14 / TOTAL},scale=216:-1,tile=14x1`, '-frames:v', '1', path.join(work, 'sheet.png')]);
