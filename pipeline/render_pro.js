@@ -7,6 +7,8 @@
 //   {"type":"offer","dur":3,"price":"49 €","rows":["2 por 80 €","3 por 105 €"],"note":"Envío gratis con seguimiento","text":"…"},
 //   {"type":"end","dur":2.5,"cta":"Compra ahora","sub":"Link en la bio"}]}
 // Words wrapped in *asterisks* are highlighted.
+// Optional: "topText" = one fixed caption at the top for the whole video (hidden on the end card);
+// "calm": true = no whip/flash, gentle camera (UGC-style 'DON'T show this to…' format).
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -78,6 +80,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#07080A;font-fam
 .cold .ph{filter:saturate(.45) brightness(.8) contrast(1.1)}
 .tag{position:absolute;left:50%;top:150px;transform:translateX(-50%);padding:14px 34px;border-radius:14px;font-size:44px;font-weight:800;letter-spacing:.08em;color:#fff}
 .tag.red{background:#E5372B}.tag.green{background:#1FA45B}
+.top{position:absolute;left:70px;right:70px;top:250px;text-align:center;color:#fff;font-size:64px;font-weight:700;line-height:1.15;-webkit-text-stroke:10px #000;paint-order:stroke fill;text-shadow:0 4px 18px rgba(0,0,0,.4);z-index:5}
 .flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
 `;
 
@@ -90,9 +93,10 @@ window.draw=t=>{
   SC.forEach(s=>{const el=document.getElementById('S'+s.i); el.style.opacity=s===cur?1:0;});
   const s=cur, el=document.getElementById('S'+s.i), lt=t-s.a, p=lt/(s.b-s.a), cam=el.querySelector('.cam');
   // handheld shake (smooth sum of sines)
-  const sx=6*Math.sin(t*2.3+s.i)+3*Math.sin(t*5.1), sy=5*Math.sin(t*1.9+2*s.i)+2.5*Math.sin(t*4.4), rot=0.35*Math.sin(t*1.7+s.i);
+  const CALM=${S.calm?1:0};
+  const K=CALM?0.3:1, sx=K*(6*Math.sin(t*2.3+s.i)+3*Math.sin(t*5.1)), sy=K*(5*Math.sin(t*1.9+2*s.i)+2.5*Math.sin(t*4.4)), rot=K*0.35*Math.sin(t*1.7+s.i);
   // whip-in: first 0.2s blur + slide + overshoot zoom
-  const w=1-eo(lt/0.22), dir=(s.i%2?1:-1);
+  const w=CALM?0:1-eo(lt/0.22), dir=(s.i%2?1:-1);
   const z0=(s.zoom||[1.0,1.12])[0], z1=(s.zoom||[1.0,1.12])[1], z=z0+(z1-z0)*eo(p*0.9) + 0.12*w;
   const f=s.focus||[0.5,0.45];
   cam.style.transformOrigin=(f[0]*100)+'% '+(f[1]*100)+'%';
@@ -111,14 +115,15 @@ window.draw=t=>{
   // white flash on hook start and offer
   const fl=document.getElementById('flash'); let fo=0;
   if(s.type==='lights') el.querySelectorAll('.L').forEach(l=>{const k=+l.dataset.k; l.style.opacity=clamp((lt-k*0.15)/0.12)*(0.8+0.2*Math.sin(t*7+k*2));});
-  if(s.hook||s.drop) fo=Math.max(fo,1-clamp(lt/0.18)); if(s.type==='offer'||s.type==='end') fo=Math.max(fo,0.85*(1-clamp(lt/0.2)));
+  const tp=document.getElementById('top'); if(tp) tp.style.opacity=s.type==='end'?0:1;
+  if(!CALM&&(s.hook||s.drop)) fo=Math.max(fo,1-clamp(lt/0.18)); if(!CALM&&(s.type==='offer'||s.type==='end')) fo=Math.max(fo,0.85*(1-clamp(lt/0.2)));
   fl.style.opacity=fo;
 };`;
 
 (async () => {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
-  await p.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>${CSS}</style></head><body>${scenes.map(layer).join('')}<div class="flash" id="flash"></div><script>${JS}</script></body></html>`, { waitUntil: 'load' });
+  await p.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>${CSS}</style></head><body>${scenes.map(layer).join('')}${S.topText ? `<div class="top" id="top">${esc(S.topText)}</div>` : ''}<div class="flash" id="flash"></div><script>${JS}</script></body></html>`, { waitUntil: 'load' });
   await p.evaluate(() => document.fonts.ready);
   const dir = path.join(work, 'frames'); fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir);
   const N = Math.ceil(TOTAL * FPS);

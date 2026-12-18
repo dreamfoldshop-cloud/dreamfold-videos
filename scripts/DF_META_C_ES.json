@@ -1,0 +1,96 @@
+{
+ "name": "DF_META_C_ES",
+ "lang": "es",
+ "calm": true,
+ "topText": "No le enseñes esto a quien duerme con la luz encendida… 🤯",
+ "track": "assets/music/xmas_upbeat_themountain.mp3",
+ "trackDrop": 23.65,
+ "scenes": [
+  {
+   "type": "photo",
+   "img": "ai_reader",
+   "dur": 2.0,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "mood": "problem"
+  },
+  {
+   "type": "photo",
+   "img": "ai_pov",
+   "dur": 2.5,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_couple",
+   "dur": 3.0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "drop": true
+  },
+  {
+   "type": "photo",
+   "img": "ai_panel",
+   "dur": 2.5,
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "focus": [
+    0.42,
+    0.52
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_side",
+   "dur": 2.0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_plane",
+   "dur": 2.0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 2.5,
+   "cta": "Compra ahora",
+   "sub": "Envío gratis con seguimiento"
+  }
+ ]
+}
