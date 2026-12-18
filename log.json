@@ -128,5 +128,31 @@
    "tiktok",
    "youtube"
   ]
+ },
+ {
+  "date": "2026-12-21T13:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_2026-12-21_Siesta",
+  "theme": "Siesta en el sofá / en el trabajo con luz",
+  "hook": "Son las tres y media. Solo querías una siesta corta.",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-21_Siesta.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=6402412940707644798",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
+ },
+ {
+  "date": "2026-12-21T20:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_2026-12-21_Meditacion",
+  "theme": "Meditación guiada antes de dormir sin auriculares",
+  "hook": "Respira hondo. Y ahora, quítate los auriculares.",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-21_Meditacion.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=-1466507498704779714",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
  }
 ]
