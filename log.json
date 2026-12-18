@@ -67,92 +67,113 @@
  {
   "date": "2026-12-18T20:00",
   "timezone": "Europe/Lisbon",
-  "name": "DF_2026-12-18_Controles",
-  "theme": "Controles en el antifaz",
-  "hook": "Estás casi dormido, y el audio sigue sonando.",
-  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-18_Controles.mp4",
+  "name": "DF_2026-12-18_Pausa",
+  "style": "pro",
+  "theme": "Controles en el antifaz: pausar sin buscar el móvil a oscuras",
+  "hook": "Medio dormido… y buscando el móvil a oscuras 😩",
+  "track": "assets/music/xmas_upbeat_themountain.mp3",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-18_Pausa.mp4",
   "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=4213945398516861395",
   "providers": [
    "tiktok",
    "youtube"
-  ]
+  ],
+  "note": "replaced old voice-style video in this slot on 2026-12-18"
  },
  {
   "date": "2026-12-19T13:00",
   "timezone": "Europe/Lisbon",
-  "name": "DF_2026-12-19_Viajes",
+  "name": "DF_2026-12-19_ViajesPro",
+  "style": "pro",
   "theme": "Viajes: avión, tren, autobús nocturno",
-  "hook": "Seis horas de viaje en bus nocturno. Y alguien ha dejado la luz encendida.",
-  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-19_Viajes.mp4",
+  "hook": "Avión, tren, bus… y las luces encendidas ✈️",
+  "track": "assets/music/xmas_future_bass_alexmorgan.mp3",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-19_ViajesPro.mp4",
   "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=-7751261367207310709",
   "providers": [
    "tiktok",
    "youtube"
-  ]
+  ],
+  "note": "replaced old voice-style video in this slot on 2026-12-18"
  },
  {
   "date": "2026-12-19T20:00",
   "timezone": "Europe/Lisbon",
-  "name": "DF_2026-12-19_SonidoLluvia",
-  "theme": "Ruido blanco / sonidos de lluvia para dormir",
-  "hook": "¿Eres de lluvia, de ruido blanco o de ventilador para dormir?",
-  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-19_SonidoLluvia.mp4",
+  "name": "DF_2026-12-19_LluviaPro",
+  "style": "pro",
+  "theme": "Ruido blanco / sonidos de lluvia para dormir, en el antifaz",
+  "hook": "Lluvia en el móvil… y luz por todas partes 🌧️",
+  "track": "assets/music/xmas_upbeat_atlasaudio.mp3",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-19_LluviaPro.mp4",
   "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=6711560874097918917",
   "providers": [
    "tiktok",
    "youtube"
-  ]
+  ],
+  "note": "replaced old voice-style video in this slot on 2026-12-18"
  },
  {
   "date": "2026-12-20T13:00",
   "timezone": "Europe/Lisbon",
-  "name": "DF_2026-12-20_Residencia",
-  "theme": "Estudiantes / residencias con compañero con la luz encendida",
-  "hook": "Son las dos de la mañana. Y el flexo de tu compañero sigue encendido.",
-  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-20_Residencia.mp4",
+  "name": "DF_2026-12-20_CompaneroPro",
+  "style": "pro",
+  "theme": "Estudiantes / residencias con compañero de habitación con la luz encendida",
+  "hook": "Tu compañero lee con la luz encendida 📚",
+  "track": "assets/music/xmas_happy_starostin.mp3",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-20_CompaneroPro.mp4",
   "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=6426613755021379848",
   "providers": [
    "tiktok",
    "youtube"
-  ]
+  ],
+  "note": "replaced old voice-style video in this slot on 2026-12-18"
  },
  {
   "date": "2026-12-20T20:00",
   "timezone": "Europe/Lisbon",
-  "name": "DF_2026-12-20_Lavarlo",
-  "theme": "Lavarlo: sacas el módulo y lavas a mano",
-  "hook": "¿Un antifaz con altavoces se puede lavar?",
-  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-20_Lavarlo.mp4",
+  "name": "DF_2026-12-20_DeLadoPro",
+  "style": "pro",
+  "theme": "Dormir de lado con auriculares: se clavan, se caen entre las sábanas",
+  "hook": "¿Auriculares para dormir de lado? 😩",
+  "track": "assets/music/xmas_merry_upbeat_soulfuljamtracks.mp3",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-20_DeLadoPro.mp4",
   "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=3984119953903865789",
   "providers": [
    "tiktok",
    "youtube"
-  ]
+  ],
+  "note": "replaced old voice-style video in this slot on 2026-12-18"
  },
  {
   "date": "2026-12-21T13:00",
   "timezone": "Europe/Lisbon",
-  "name": "DF_2026-12-21_Siesta",
-  "theme": "Siesta en el sofá / en el trabajo con luz",
-  "hook": "Son las tres y media. Solo querías una siesta corta.",
-  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-21_Siesta.mp4",
+  "name": "DF_2026-12-21_RegaloPro",
+  "style": "pro",
+  "theme": "Regalo de Navidad (solo hasta el 25 dic 2026)",
+  "hook": "¿Regalo para quien duerme con luz? 🎁",
+  "track": "assets/music/xmas_once_upon_bombinsound.mp3",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-21_RegaloPro.mp4",
   "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=6402412940707644798",
   "providers": [
    "tiktok",
    "youtube"
-  ]
+  ],
+  "note": "replaced old voice-style video in this slot on 2026-12-18"
  },
  {
   "date": "2026-12-21T20:00",
   "timezone": "Europe/Lisbon",
-  "name": "DF_2026-12-21_Meditacion",
+  "name": "DF_2026-12-21_MeditacionPro",
+  "style": "pro",
   "theme": "Meditación guiada antes de dormir sin auriculares",
-  "hook": "Respira hondo. Y ahora, quítate los auriculares.",
-  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-21_Meditacion.mp4",
+  "hook": "Meditar con algo dentro de la oreja 😩",
+  "track": "assets/music/xmas_upbeat_themountain.mp3",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-21_MeditacionPro.mp4",
   "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=-1466507498704779714",
   "providers": [
    "tiktok",
    "youtube"
-  ]
+  ],
+  "note": "replaced old voice-style video in this slot on 2026-12-18"
  }
 ]
