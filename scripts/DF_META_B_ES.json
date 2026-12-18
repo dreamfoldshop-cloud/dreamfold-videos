@@ -1,7 +1,6 @@
 {
  "name": "DF_META_B_ES",
  "lang": "es",
- "seed": 4,
  "scenes": [
   {
    "type": "lights",
@@ -97,5 +96,6 @@
    "cta": "Compra ahora",
    "sub": "Envío gratis con seguimiento"
   }
- ]
+ ],
+ "music": false
 }

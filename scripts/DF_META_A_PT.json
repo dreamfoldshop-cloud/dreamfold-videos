@@ -1,7 +1,6 @@
 {
  "name": "DF_META_A_PT",
  "lang": "pt",
- "seed": 2,
  "scenes": [
   {
    "type": "photo",
@@ -100,5 +99,6 @@
    "cta": "Compra já",
    "sub": "Envio grátis com seguimento"
   }
- ]
+ ],
+ "music": false
 }
