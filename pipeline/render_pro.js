@@ -132,9 +132,11 @@ window.draw=t=>{
     // real licensed track from assets/music (see assets/music/LICENSES.md) + SFX layer
     const sfx = path.join(work, 'sfx.wav');
     execFileSync('python3', ['-W', 'ignore', path.join(__dirname, 'music_pro.py'), String(TOTAL), sfx, cuts, String(drop ? drop.a : TOTAL - 2.5), '1', 'sfx']);
-    const tr = path.join(ROOT, S.track), ss = String(S.trackStart || 0);
+    // trackDrop: second in the song where the energy jumps (LICENSES.md) -> lands on the "drop" scene; quieter before it
+    const dA = drop ? drop.a : 0;
+    const tr = path.join(ROOT, S.track), ss = String(S.trackDrop != null ? Math.max(0, S.trackDrop - dA) : (S.trackStart || 0));
     execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', ss, '-t', String(TOTAL), '-i', tr, '-i', sfx, '-filter_complex',
-      `[0:a]aresample=44100,afade=t=in:d=0.05,afade=t=out:st=${(TOTAL - 0.9).toFixed(2)}:d=0.9,volume=0.9[m];[1:a]volume=0.55[x];[m][x]amix=inputs=2:normalize=0[o]`,
+      `[0:a]aresample=44100,volume='if(lt(t,${dA}),0.55,1)':eval=frame,afade=t=in:d=0.05,afade=t=out:st=${(TOTAL - 0.9).toFixed(2)}:d=0.9,volume=0.9[m];[1:a]volume=0.55[x];[m][x]amix=inputs=2:normalize=0[o]`,
       '-map', '[o]', '-ac', '2', music]);
   } else if (S.music === 'xmas') execFileSync('python3', ['-W', 'ignore', path.join(__dirname, 'music_xmas.py'), String(TOTAL), music, cuts, String(drop ? drop.a : 0)]);
   else execFileSync('python3', ['-W', 'ignore', path.join(__dirname, 'music_pro.py'), String(TOTAL), music, cuts, String(offer ? offer.a : TOTAL - 3), String(S.seed || 1)].concat(S.music === false ? ['sfx'] : []));

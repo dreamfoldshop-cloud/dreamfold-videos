@@ -1,0 +1,133 @@
+{
+ "name": "DF_AD_NATAL2_PT",
+ "scenes": [
+  {
+   "type": "photo",
+   "text": "O teu par lê com a luz *acesa*… 😩",
+   "dur": 2.5,
+   "capY": 1250,
+   "img": "ai_reader",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "hook": true,
+   "mood": "problem",
+   "tag": "PROBLEMA",
+   "tagColor": "red"
+  },
+  {
+   "type": "lights",
+   "text": "Candeeiros, ecrãs, *luz* por todo o lado",
+   "dur": 2.0,
+   "capY": 900,
+   "tag": "PROBLEMA",
+   "tagColor": "red"
+  },
+  {
+   "type": "photo",
+   "text": "*Solução:* Dreamfold One 😴",
+   "dur": 2.5,
+   "capY": 300,
+   "img": "ai_couple",
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "drop": true,
+   "tag": "SOLUÇÃO",
+   "tagColor": "green"
+  },
+  {
+   "type": "photo",
+   "text": "Copas 3D: *zero pressão* nos olhos",
+   "dur": 2.0,
+   "capY": 300,
+   "img": "ai_pov",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "type": "photo",
+   "text": "Música e pausa *sem tocar no telemóvel*",
+   "dur": 2.0,
+   "capY": 280,
+   "img": "ai_panel",
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "focus": [
+    0.42,
+    0.52
+   ]
+  },
+  {
+   "type": "photo",
+   "text": "*Às escuras*, com a tua música 🎧",
+   "dur": 2.0,
+   "capY": 1350,
+   "img": "ai_side",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "type": "photo",
+   "text": "Também *em viagem* ✈️",
+   "dur": 1.5,
+   "capY": 1350,
+   "img": "ai_plane",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "type": "photo",
+   "text": "Ideia de *presente* para o Natal 🎁",
+   "dur": 2.0,
+   "capY": 230,
+   "img": "ai_gift",
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.4,
+    0.7
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 2.5,
+   "cta": "Link na bio",
+   "sub": ""
+  }
+ ],
+ "track": "assets/music/xmas_upbeat_themountain.mp3",
+ "trackDrop": 23.65
+}

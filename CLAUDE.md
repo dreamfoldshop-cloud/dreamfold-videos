@@ -22,8 +22,8 @@ The owner does not review videos before they go out, so every rule below is bind
      - `{"type": "lights"}` — dark room full of glowing lights (problem: light everywhere). capY 900
      Never use `cups_cut`, `main_cut` or the `*_full.jpg` supplier photos (owner: not professional). Vary order, zoom and hooks so the two daily videos don't look the same.
 4. Music (never copyrighted songs — no "Last Christmas", no TikTok hits; they get muted/blocked on business accounts):
-   - If `assets/music/LICENSES.md` lists tracks: use one with `"track": "assets/music/<file>", "trackStart": <s>` (start on a strong part of the song), and don't reuse the track of the previous day's videos (see log.json).
-   - Otherwise, for videos published up to 25 Dec 2026: `"music": "xmas"` (original Jingle Bells arrangement, public domain; enters on the `drop` scene). After 25 Dec: omit `music` and set `"seed"` 1–5 (original upbeat track), different from the previous video.
+   - Use the licensed real tracks in `assets/music/LICENSES.md` (respect each track's "use until" date): `"track": "assets/music/<file>", "trackDrop": <drop from the table>` — the song's drop then lands on the SOLUCIÓN scene and the music is quieter during the problem part. Use a different track for each of the day's two videos and not the same as the previous day's (see log.json).
+   - If no track is valid for the publication date (e.g. only Christmas tracks and it's after 25 Dec 2026): omit `track`/`music` and set `"seed"` 1–5 (original upbeat track), different from the previous video.
 5. Render: `NODE_PATH="$(npm root -g)" node pipeline/render_pro.js scripts/<file>.json out/<name>.mp4`. Open `work/<name>/sheet.png` and also extract 3 full frames (ffmpeg -ss) to check: captions readable, not over faces, no overlap with the PROBLEMA/SOLUCIÓN tag, no empty frames. Fix and re-render if needed.
 6. `git add scripts out log.json && git commit && git push` (videos must be pushed before scheduling: Metricool downloads them from the public raw URL
    `https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/<name>.mp4`). Check the URL returns 200 before scheduling.
