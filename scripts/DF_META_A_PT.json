@@ -1,0 +1,104 @@
+{
+ "name": "DF_META_A_PT",
+ "lang": "pt",
+ "seed": 2,
+ "scenes": [
+  {
+   "type": "photo",
+   "img": "ai_reader",
+   "text": "O teu par lê com a luz *acesa*… 😩",
+   "dur": 2.5,
+   "capY": 1250,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "hook": true,
+   "tag": "PROBLEMA",
+   "tagColor": "red",
+   "mood": "problem"
+  },
+  {
+   "type": "lights",
+   "text": "Candeeiros, ecrãs, *luz* por todo o lado",
+   "dur": 2.0,
+   "capY": 900,
+   "tag": "PROBLEMA",
+   "tagColor": "red",
+   "mood": "problem"
+  },
+  {
+   "type": "photo",
+   "img": "ai_couple",
+   "text": "*Solução:* Dreamfold One 😴",
+   "dur": 2.5,
+   "capY": 300,
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "tag": "SOLUÇÃO",
+   "tagColor": "green",
+   "drop": true
+  },
+  {
+   "type": "photo",
+   "img": "ai_pov",
+   "text": "Copas 3D: *zero pressão* nos olhos",
+   "dur": 2.0,
+   "capY": 300,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_panel",
+   "text": "A tua música ou podcast *na fita* 🎧",
+   "dur": 2.5,
+   "capY": 280,
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "focus": [
+    0.42,
+    0.52
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_side",
+   "text": "Dorme de lado *sem incómodos*",
+   "dur": 2.0,
+   "capY": 1350,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 2.5,
+   "cta": "Compra já",
+   "sub": "Envio grátis com seguimento"
+  }
+ ]
+}

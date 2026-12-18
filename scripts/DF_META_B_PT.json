@@ -1,0 +1,101 @@
+{
+ "name": "DF_META_B_PT",
+ "lang": "pt",
+ "seed": 4,
+ "scenes": [
+  {
+   "type": "lights",
+   "text": "Avião, comboio, autocarro… e luzes *acesas* ✈️",
+   "dur": 2.5,
+   "capY": 900,
+   "hook": true,
+   "tag": "PROBLEMA",
+   "tagColor": "red",
+   "mood": "problem"
+  },
+  {
+   "type": "photo",
+   "img": "ai_plane",
+   "text": "*Solução:* Dreamfold One 😴",
+   "dur": 2.5,
+   "capY": 1350,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "tag": "SOLUÇÃO",
+   "tagColor": "green",
+   "drop": true
+  },
+  {
+   "type": "photo",
+   "img": "ai_panel",
+   "text": "Pausa e volume *na máscara*",
+   "dur": 2.0,
+   "capY": 280,
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "focus": [
+    0.42,
+    0.52
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_pov",
+   "text": "Copas 3D que *bloqueiam a luz*",
+   "dur": 2.0,
+   "capY": 300,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_couple",
+   "text": "O teu par *lê*, tu dormes",
+   "dur": 2.0,
+   "capY": 300,
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_side",
+   "text": "E em casa, *igual* de escuro",
+   "dur": 2.5,
+   "capY": 1350,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 2.5,
+   "cta": "Compra já",
+   "sub": "Envio grátis com seguimento"
+  }
+ ]
+}
