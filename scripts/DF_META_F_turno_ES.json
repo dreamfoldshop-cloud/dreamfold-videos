@@ -1,0 +1,95 @@
+{
+ "name": "DF_META_F_turno_ES",
+ "lang": "es",
+ "premium": true,
+ "music": false,
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "assets/clips/side8.mp4",
+   "from": 0.2,
+   "dur": 2.6,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "text": "¿Trabajas *de noche?*",
+   "capY": 1180,
+   "hook": true
+  },
+  {
+   "type": "photo",
+   "img": "ai_reader",
+   "dur": 2.2,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "text": "Y la luz | *no te deja dormir.*",
+   "capY": 1180,
+   "mood": "problem"
+  },
+  {
+   "type": "clip",
+   "src": "assets/clips/sheets.mp4",
+   "from": 0,
+   "dur": 3.4,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "text": "Copas 3D: oscuridad | *sin presión*",
+   "capY": 1180
+  },
+  {
+   "type": "clip",
+   "src": "assets/clips/panel8.mp4",
+   "from": 6.35,
+   "dur": 1.6,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "text": "Tu ruido blanco, | *por Bluetooth*",
+   "capY": 1180
+  },
+  {
+   "type": "photo",
+   "img": "ai_side",
+   "dur": 2.4,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "text": "Duerme de día | *a oscuras.*",
+   "capY": 1180
+  },
+  {
+   "type": "end",
+   "dur": 3.0,
+   "product": "Dreamfold One",
+   "cta": "Compra ahora",
+   "sub": "Envío gratis con seguimiento"
+  }
+ ]
+}

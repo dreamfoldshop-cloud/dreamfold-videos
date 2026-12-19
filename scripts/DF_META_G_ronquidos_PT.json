@@ -1,0 +1,95 @@
+{
+ "name": "DF_META_G_ronquidos_PT",
+ "lang": "pt",
+ "premium": true,
+ "music": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "img": "ai_reader",
+   "dur": 2.6,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "text": "O teu par *ressona?*",
+   "capY": 1180,
+   "mood": "problem",
+   "hook": true
+  },
+  {
+   "type": "clip",
+   "src": "assets/clips/panel_press.mp4",
+   "from": 0,
+   "dur": 1.65,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "text": "Põe o teu | *ruído branco.*",
+   "capY": 1180
+  },
+  {
+   "type": "clip",
+   "src": "assets/clips/side8.mp4",
+   "from": 0.2,
+   "dur": 3.0,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "text": "Colunas finas | *na fita*",
+   "capY": 1180
+  },
+  {
+   "type": "photo",
+   "img": "ai_pov",
+   "dur": 2.3,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "text": "Sem auriculares. | *Pausa e volume aqui.*",
+   "capY": 1180
+  },
+  {
+   "type": "clip",
+   "src": "assets/clips/sheets.mp4",
+   "from": 0,
+   "dur": 3.0,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "text": "Copas 3D: | *nada pressiona* os teus olhos",
+   "capY": 1180
+  },
+  {
+   "type": "end",
+   "dur": 3.0,
+   "product": "Dreamfold One",
+   "cta": "Compra já",
+   "sub": "Envio grátis com seguimento"
+  }
+ ]
+}
