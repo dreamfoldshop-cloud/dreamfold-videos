@@ -12,12 +12,18 @@ const ADS = {
   ['2_viaje', 'ai_plane', '50% 30%', 'Duerme en el avión<br>*como en casa*.', 'Oscuridad y tu audio, en un solo antifaz', ['Bloquea la luz', 'Pausa y volumen', 'Sin auriculares']],
   ['3_lado', 'ai_side', '55% 40%', 'Duerme de lado<br>*sin presión* en los ojos.', 'Copas 3D: espacio para los ojos', ['Copas 3D', 'Altavoces finos', 'Lavable a mano']],
   ['4_boton', 'ai_panel', '42% 50%', 'Tu música o podcast,<br>*en la banda*.', 'Botones en el antifaz para volumen y pausa', ['Bluetooth', 'Módulo extraíble', 'Lavable a mano']],
+  ['5_turno', 'ai_side', '55% 40%', '¿Trabajas de noche?<br>Duerme de día *a oscuras*.', 'Bloquea la luz y pon tu audio desde el móvil', ['Bloquea la luz', 'Copas 3D', 'Audio Bluetooth']],
+  ['6_ronquidos', 'ai_pov', '50% 50%', '¿Tu pareja *ronca*?<br>Ponte tu ruido blanco.', 'Altavoces finos en la banda, audio por Bluetooth', ['Sin auriculares', 'Pausa y volumen', 'Copas 3D']],
+  ['7_auriculares', 'ai_panel', '42% 50%', 'Deja de dormir<br>*con auriculares*.', 'Los altavoces van dentro de la banda', ['Bluetooth', 'Botones en el antifaz', 'Lavable a mano']],
  ],
  pt: [
   ['1_casal', 'ai_couple', '50% 45%', 'O teu par lê com a luz *acesa*.<br>Tu dormes.', 'Máscara 3D com colunas na fita', ['Copas 3D', 'Bloqueia a luz', 'Áudio Bluetooth']],
   ['2_viagem', 'ai_plane', '50% 30%', 'Dorme no avião<br>*como em casa*.', 'Escuridão e o teu áudio, numa só máscara', ['Bloqueia a luz', 'Pausa e volume', 'Sem auriculares']],
   ['3_lado', 'ai_side', '55% 40%', 'Dorme de lado<br>*sem pressão* nos olhos.', 'Copas 3D: espaço para os olhos', ['Copas 3D', 'Colunas finas', 'Lavável à mão']],
   ['4_botao', 'ai_panel', '42% 50%', 'A tua música ou podcast,<br>*na fita*.', 'Botões na máscara para volume e pausa', ['Bluetooth', 'Módulo removível', 'Lavável à mão']],
+  ['5_turno', 'ai_side', '55% 40%', 'Trabalhas por turnos?<br>Dorme de dia *às escuras*.', 'Bloqueia a luz e põe o teu áudio a partir do telemóvel', ['Bloqueia a luz', 'Copas 3D', 'Áudio Bluetooth']],
+  ['6_ressonar', 'ai_pov', '50% 50%', 'O teu par *ressona*?<br>Põe o teu ruído branco.', 'Colunas finas na fita, áudio por Bluetooth', ['Sem auriculares', 'Pausa e volume', 'Copas 3D']],
+  ['7_auriculares', 'ai_panel', '42% 50%', 'Deixa de dormir<br>*com auriculares*.', 'As colunas vão dentro da fita', ['Bluetooth', 'Botões na máscara', 'Lavável à mão']],
  ]};
 const FOOT = { es: 'Envío gratis con seguimiento', pt: 'Envio grátis com seguimento' };
 const page = (a, l) => `<html><head><style>
