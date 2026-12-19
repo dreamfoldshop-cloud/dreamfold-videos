@@ -1,0 +1,126 @@
+{
+ "name": "DF_META_E_ES_voz",
+ "lang": "es",
+ "premium": true,
+ "music": false,
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "assets/clips/couple.mp4",
+   "from": 0,
+   "dur": 2.8,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "text": "Ella lee *hasta tarde.*",
+   "capY": 1180,
+   "hook": true
+  },
+  {
+   "type": "clip",
+   "src": "assets/clips/side8.mp4",
+   "from": 0.2,
+   "dur": 3.0,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "text": "Tú duermes. *A oscuras.*",
+   "capY": 1180
+  },
+  {
+   "type": "clip",
+   "src": "assets/clips/sheets.mp4",
+   "from": 0,
+   "dur": 3.6,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "text": "Copas 3D: | *nada presiona* tus ojos",
+   "capY": 1180
+  },
+  {
+   "type": "clip",
+   "src": "assets/clips/panel8.mp4",
+   "from": 6.35,
+   "dur": 1.6,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "text": "Música por Bluetooth, | *sin auriculares*",
+   "capY": 1180
+  },
+  {
+   "type": "photo",
+   "img": "ai_plane",
+   "dur": 2.35,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "text": "En casa o *de viaje*",
+   "capY": 1180
+  },
+  {
+   "type": "photo",
+   "img": "ai_pov",
+   "dur": 3.37,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "text": "Módulo extraíble. | *Lavable a mano.*",
+   "capY": 1180
+  },
+  {
+   "type": "clip",
+   "src": "assets/clips/couple.mp4",
+   "from": 4.2,
+   "dur": 2.91,
+   "zoom": [
+    1.04,
+    1.1
+   ],
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "text": "Duerme a tu hora. | *No a la suya.*",
+   "capY": 1180
+  },
+  {
+   "type": "end",
+   "dur": 4.11,
+   "product": "Dreamfold One",
+   "cta": "Compra ahora",
+   "sub": "Envío gratis con seguimiento"
+  }
+ ]
+}

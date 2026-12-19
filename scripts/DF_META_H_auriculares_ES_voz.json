@@ -1,0 +1,109 @@
+{
+ "name": "DF_META_H_auriculares_ES_voz",
+ "lang": "es",
+ "premium": true,
+ "music": false,
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "assets/clips/side8.mp4",
+   "from": 0.2,
+   "dur": 3.0,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "text": "Deja de dormir | *con auriculares.*",
+   "capY": 1180,
+   "hook": true
+  },
+  {
+   "type": "clip",
+   "src": "assets/clips/panel8.mp4",
+   "from": 6.35,
+   "dur": 1.6,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "text": "Los altavoces van | *en la banda*",
+   "capY": 1180
+  },
+  {
+   "type": "photo",
+   "img": "ai_panel",
+   "dur": 3.1,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "text": "Volumen y pausa, | *en el antifaz*",
+   "capY": 1180
+  },
+  {
+   "type": "clip",
+   "src": "assets/clips/sheets.mp4",
+   "from": 0,
+   "dur": 3.4,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "text": "Copas 3D: espacio | *para tus ojos*",
+   "capY": 1180
+  },
+  {
+   "type": "photo",
+   "img": "ai_pov",
+   "dur": 3.14,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "text": "Módulo extraíble. | *Lavable a mano.*",
+   "capY": 1180
+  },
+  {
+   "type": "photo",
+   "img": "ai_plane",
+   "dur": 2.3,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "text": "En casa o *de viaje*",
+   "capY": 1180
+  },
+  {
+   "type": "end",
+   "dur": 3.88,
+   "product": "Dreamfold One",
+   "cta": "Compra ahora",
+   "sub": "Envío gratis con seguimiento"
+  }
+ ]
+}
