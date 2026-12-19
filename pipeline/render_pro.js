@@ -9,6 +9,7 @@
 // Words wrapped in *asterisks* are highlighted.
 // Optional: "topText" = one fixed caption at the top for the whole video (hidden on the end card);
 // "calm": true = no whip/flash, gentle camera (UGC-style 'DON'T show this to…' format).
+// {"type":"clip","src":"assets/clips/x.mp4","from":0,...}: real video clip (AI image-to-video), muted; plays from "from" s.
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -34,7 +35,8 @@ const words = txt => { let on = false; return (txt || '').split(' ').filter(Bool
 
 function layer(s) {
   let inner = '';
-  if (s.type === 'photo') inner = `<img class="ph" src="${img(s.img)}"><div class="vig"></div>`;
+  if (s.type === 'clip') inner = `<img class="ph" id="C${s.i}"><div class="vig"></div>`;
+  else if (s.type === 'photo') inner = `<img class="ph" src="${img(s.img)}"><div class="vig"></div>`;
   else if (s.type === 'cut') inner = `<div class="dark"></div><div class="glowbg"></div><img class="cutimg" src="${img(s.img)}">`;
   else if (s.type === 'offer') inner = `<div class="dark"></div><div class="glowbg"></div><img class="offimg" src="${img(s.img || 'main')}">
     <div class="offer"><div class="price">${esc(s.price)}</div>${(s.rows || []).map((r, k) => `<div class="row" data-k="${k}">${esc(r)}</div>`).join('')}
@@ -127,7 +129,18 @@ window.draw=t=>{
   await p.evaluate(() => document.fonts.ready);
   const dir = path.join(work, 'frames'); fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir);
   const N = Math.ceil(TOTAL * FPS);
-  for (let i = 0; i < N; i++) { await p.evaluate(t => window.draw(t), i / FPS); await p.screenshot({ path: `${dir}/f${String(i).padStart(4, '0')}.jpg`, type: 'jpeg', quality: 92 }); }
+  // clips: pre-extract frames at FPS, swapped into the scene's <img> each frame
+  const clipFrames = {};
+  for (const s of scenes.filter(s => s.type === 'clip')) {
+    const cd = path.join(work, 'clip' + s.i); fs.rmSync(cd, { recursive: true, force: true }); fs.mkdirSync(cd);
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', String(s.from || 0), '-t', String(s.dur + 0.2), '-i', path.join(ROOT, s.src), '-vf', `fps=${FPS}`, '-q:v', '2', `${cd}/c%04d.jpg`]);
+    clipFrames[s.i] = fs.readdirSync(cd).sort().map(f => path.join(cd, f));
+  }
+  for (let i = 0; i < N; i++) {
+    const t = i / FPS, cs = scenes.find(s => t >= s.a && t < s.b);
+    if (cs && cs.type === 'clip') { const fr = clipFrames[cs.i]; const f = fr[Math.min(fr.length - 1, Math.floor((t - cs.a) * FPS))];
+      await p.evaluate(async ([id, src]) => { const im = document.getElementById(id); im.src = src; await im.decode(); }, ['C' + cs.i, b64(f)]); }
+    await p.evaluate(t => window.draw(t), t); await p.screenshot({ path: `${dir}/f${String(i).padStart(4, '0')}.jpg`, type: 'jpeg', quality: 92 }); }
   await b.close();
   const music = path.join(work, 'music.wav');
   const cuts = scenes.slice(1).map(s => s.a.toFixed(3)).join(',');
@@ -149,5 +162,6 @@ window.draw=t=>{
     '-af', 'loudnorm=I=-14:TP=-1.0:LRA=9,aresample=44100', '-c:v', 'libx264', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-crf', '18', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out]);
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', out, '-vf', `fps=${14 / TOTAL},scale=216:-1,tile=14x1`, '-frames:v', '1', path.join(work, 'sheet.png')]);
   fs.rmSync(dir, { recursive: true, force: true });
+  Object.keys(clipFrames).forEach(k => fs.rmSync(path.join(work, 'clip' + k), { recursive: true, force: true }));
   console.log('done', out, TOTAL.toFixed(1) + 's');
 })();

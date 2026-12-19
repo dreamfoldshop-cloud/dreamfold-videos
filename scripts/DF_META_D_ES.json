@@ -1,0 +1,97 @@
+{
+ "name": "DF_META_D_ES",
+ "lang": "es",
+ "calm": true,
+ "music": false,
+ "topText": "POV: por fin duermes aunque tu pareja lea hasta tarde 😴",
+ "scenes": [
+  {
+   "type": "photo",
+   "img": "ai_reader",
+   "dur": 2.0,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "mood": "problem"
+  },
+  {
+   "type": "clip",
+   "src": "assets/clips/side.mp4",
+   "from": 0,
+   "dur": 3.0,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "drop": true
+  },
+  {
+   "type": "clip",
+   "src": "assets/clips/panel_press.mp4",
+   "from": 0,
+   "dur": 1.65,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "focus": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_couple",
+   "dur": 2.5,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_pov",
+   "dur": 2.0,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_plane",
+   "dur": 2.0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 2.5,
+   "cta": "Compra ahora",
+   "sub": "Envío gratis con seguimiento"
+  }
+ ]
+}
