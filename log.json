@@ -205,5 +205,35 @@
    "tiktok"
   ],
   "note": "extra 17:00 slot requested by owner; TikTok only"
+ },
+ {
+  "date": "2026-12-22T13:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_2026-12-22_PodcastPro",
+  "style": "pro",
+  "theme": "Dormirse con un podcast o música sin auriculares",
+  "hook": "Tu podcast para dormir… y la luz encendida 😩",
+  "track": "assets/music/xmas_upbeat_atlasaudio.mp3",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-22_PodcastPro.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=225509005518062245",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
+ },
+ {
+  "date": "2026-12-22T20:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_2026-12-22_TourPro",
+  "style": "pro",
+  "theme": "Lo que hay dentro del antifaz: copas, altavoces, módulo, botones (tour del producto)",
+  "hook": "Luz que se cuela por todas partes 💡",
+  "track": "assets/music/xmas_future_bass_alexmorgan.mp3",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-22_TourPro.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=-4886448459595428937",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
  }
 ]
