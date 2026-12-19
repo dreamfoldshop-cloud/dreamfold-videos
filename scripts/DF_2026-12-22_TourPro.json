@@ -1,0 +1,125 @@
+{
+ "name": "DF_2026-12-22_TourPro",
+ "lang": "es",
+ "date": "2026-12-22T20:00",
+ "theme": "Lo que hay dentro del antifaz: copas, altavoces, módulo, botones (tour del producto)",
+ "caption": "Qué hay dentro de Dreamfold One 👀 Copas 3D con espacio para los ojos, altavoces finos en la banda con audio por Bluetooth, botones de volumen y pausa, y módulo de audio extraíble para lavarlo a mano. #antifaz #dormirmejor #gadgets #rutinadenoche #bluetooth",
+ "tiktok_title": "Qué hay dentro de este antifaz",
+ "youtube_title": "Qué hay dentro de este antifaz 👀 #shorts",
+ "track": "assets/music/xmas_future_bass_alexmorgan.mp3",
+ "trackDrop": 64.03,
+ "scenes": [
+  {
+   "type": "lights",
+   "text": "Luz que se cuela *por todas partes* 💡",
+   "dur": 2.5,
+   "capY": 900,
+   "hook": true,
+   "tag": "PROBLEMA",
+   "tagColor": "red",
+   "mood": "problem"
+  },
+  {
+   "type": "photo",
+   "img": "ai_reader",
+   "text": "Y antifaces que *aprietan los ojos*",
+   "dur": 2.0,
+   "capY": 1250,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "tag": "PROBLEMA",
+   "tagColor": "red",
+   "mood": "problem"
+  },
+  {
+   "type": "photo",
+   "img": "ai_pov",
+   "text": "Solución: mira *por dentro* 👀",
+   "dur": 2.5,
+   "capY": 300,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "tag": "SOLUCIÓN",
+   "tagColor": "green",
+   "drop": true
+  },
+  {
+   "type": "photo",
+   "img": "ai_side",
+   "text": "*Copas 3D*: espacio para los ojos",
+   "dur": 2.0,
+   "capY": 1350,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_panel",
+   "text": "*Botones* de volumen y pausa",
+   "dur": 2.0,
+   "capY": 280,
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "focus": [
+    0.42,
+    0.52
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_gift",
+   "text": "Módulo *extraíble*, lavable a mano",
+   "dur": 2.0,
+   "capY": 230,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.4,
+    0.7
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_plane",
+   "text": "Tu audio *por Bluetooth* desde la banda",
+   "dur": 2.0,
+   "capY": 1350,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 2.5,
+   "cta": "Link en la bio",
+   "sub": ""
+  }
+ ]
+}
