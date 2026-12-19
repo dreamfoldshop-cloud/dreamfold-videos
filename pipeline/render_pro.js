@@ -9,6 +9,7 @@
 // Words wrapped in *asterisks* are highlighted.
 // Optional: "topText" = one fixed caption at the top for the whole video (hidden on the end card);
 // "calm": true = no whip/flash, gentle camera (UGC-style 'DON'T show this to…' format).
+// "premium": true = clean white captions (no stroke, fade-up), 0.25s crossfades, uniform grade; text kept in the 4:5-safe middle band.
 // {"type":"clip","src":"assets/clips/x.mp4","from":0,...}: real video clip (AI image-to-video), muted; plays from "from" s.
 const { chromium } = require('playwright');
 const fs = require('fs');
@@ -31,6 +32,7 @@ const TOTAL = t0;
 const esc = x => x.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const words = txt => { let on = false; return (txt || '').split(' ').filter(Boolean).map(w => {
   const st = w.startsWith('*'); if (st) on = true; const hi = on; if (w.replace(/[^*]/g, '').length % 2 === 1 ? !st : w.lastIndexOf('*') > 0) on = false;
+  if (w === '|') return '<br>';
   return `<span class="w${hi ? ' hi' : ''}">${esc(w.replace(/\*/g, ''))}</span>`; }).join(' '); };
 
 function layer(s) {
@@ -43,7 +45,7 @@ function layer(s) {
     <div class="note">${esc(s.note || '')}</div></div>`;
   else if (s.type === 'lights') inner = `<div class="room"></div>` + [[820, 640, '#FFC46B', 300], [700, 1180, '#6BD1FF', 140], [230, 1020, '#FF3B30', 120], [300, 560, '#E9ECF0', 220], [560, 330, '#FFE2B0', 380], [880, 1500, '#9BE7FF', 160]]
       .map(([x, y, c, z], k) => `<div class="L" data-k="${k}" style="left:${x}px;top:${y}px;width:${z}px;height:${z}px;margin:${-z / 2}px;background:radial-gradient(circle,${c} 0,${c} 14%,${c}66 26%,${c}22 46%,transparent 70%)"></div>`).join('');
-  else if (s.type === 'end') inner = `<div class="dark"></div><div class="glow"></div><div class="endc">${MARK}<div class="brand">dreamfold</div>
+  else if (s.type === 'end') inner = `<div class="dark"></div><div class="glow"></div><div class="endc">${MARK}<div class="brand">dreamfold</div>${s.product ? `<div class="prod">${esc(s.product)}</div>` : ''}
     <div class="btn">${esc(s.cta)} <span>→</span></div><div class="sub">${esc(s.sub || '')}</div></div>`;
   const tag = s.tag ? `<div class="tag ${s.tagColor || 'red'}">${esc(s.tag)}</div>` : '';
   const cap = s.text ? `<div class="cap${s.hook ? ' hook' : ''}" style="top:${s.capY || 300}px">${words(s.text)}</div>` : '';
@@ -91,11 +93,12 @@ const SC=${JSON.stringify(scenes.map(({ i, a, b, type, zoom, focus, hook, drop }
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)); const eo=x=>1-Math.pow(1-clamp(x),3);
 const back=x=>{x=clamp(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
 window.draw=t=>{
+  const CALM=${S.calm||S.premium?1:0}, PREM=${S.premium?1:0};
   const cur=SC.find(s=>t>=s.a&&t<s.b)||SC[SC.length-1];
-  SC.forEach(s=>{const el=document.getElementById('S'+s.i); el.style.opacity=s===cur?1:0;});
+  const XF=0.25, prev=SC[SC.indexOf(cur)-1], lt0=t-cur.a;
+  SC.forEach(s=>{const el=document.getElementById('S'+s.i); el.style.opacity=s===cur?(PREM&&prev&&lt0<XF?lt0/XF:1):(PREM&&s===prev&&lt0<XF?1:0);});
   const s=cur, el=document.getElementById('S'+s.i), lt=t-s.a, p=lt/(s.b-s.a), cam=el.querySelector('.cam');
   // handheld shake (smooth sum of sines)
-  const CALM=${S.calm?1:0};
   const K=CALM?0.3:1, sx=K*(6*Math.sin(t*2.3+s.i)+3*Math.sin(t*5.1)), sy=K*(5*Math.sin(t*1.9+2*s.i)+2.5*Math.sin(t*4.4)), rot=K*0.35*Math.sin(t*1.7+s.i);
   // whip-in: first 0.2s blur + slide + overshoot zoom
   const w=CALM?0:1-eo(lt/0.22), dir=(s.i%2?1:-1);
@@ -105,7 +108,8 @@ window.draw=t=>{
   cam.style.transform='translate('+(sx+dir*w*160)+'px,'+(sy)+'px) rotate('+rot+'deg) scale('+z+')';
   cam.style.filter=w>0.02?'blur('+(w*14)+'px)':'none';
   // word-by-word captions
-  el.querySelectorAll('.w').forEach((wd,k)=>{const q=(lt-0.12-k*0.11)/0.16; wd.style.opacity=clamp(q*3); wd.style.transform='scale('+(q<=0?0.6:0.6+0.4*back(q))+')';});
+  el.querySelectorAll('.w').forEach((wd,k)=>{ if(PREM){const q=(lt-0.2-k*0.07)/0.35; wd.style.opacity=clamp(q); wd.style.transform='translateY('+(1-eo(q))*22+'px)'; return;}
+    const q=(lt-0.12-k*0.11)/0.16; wd.style.opacity=clamp(q*3); wd.style.transform='scale('+(q<=0?0.6:0.6+0.4*back(q))+')';});
   // offer reveal
   if(s.type==='offer'){const pr=el.querySelector('.price'); const q=(lt-0.05)/0.3; pr.style.transform='scale('+(0.5+0.5*back(q))+')'; pr.style.opacity=clamp(q*3);
     el.querySelectorAll('.row').forEach(r=>{const k=+r.dataset.k, q2=(lt-0.55-k*0.25)/0.25; r.style.opacity=clamp(q2*2); r.style.transform='translateY('+(1-eo(q2))*40+'px)';});
@@ -125,7 +129,14 @@ window.draw=t=>{
 (async () => {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
-  await p.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>${CSS}</style></head><body>${scenes.map(layer).join('')}${S.topText ? `<div class="top" id="top">${esc(S.topText)}</div>` : ''}<div class="flash" id="flash"></div><script>${JS}</script></body></html>`, { waitUntil: 'load' });
+  const PREM = S.premium ? `
+.cap{font-size:66px;font-weight:650;letter-spacing:-.02em;line-height:1.14;-webkit-text-stroke:0;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.35),0 8px 40px rgba(0,0,0,.55);left:90px;right:90px}
+.cap.hook{font-size:80px;left:80px;right:80px}
+.w.hi{color:#FFB08F}
+.ph{filter:contrast(1.05) saturate(1.04) brightness(1.02)}
+.vig{background:linear-gradient(180deg,transparent 48%,rgba(0,0,0,.5) 62%,rgba(0,0,0,.55) 72%,rgba(0,0,0,.2) 100%),radial-gradient(120% 90% at 50% 50%,transparent 60%,rgba(0,0,0,.35) 100%)}
+.brand{font-size:96px}.prod{color:#C5CAD2;font-size:46px;font-weight:500;letter-spacing:.02em;margin-top:-10px}` : '';
+  await p.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>${CSS}${PREM}</style></head><body>${scenes.map(layer).join('')}${S.topText ? `<div class="top" id="top">${esc(S.topText)}</div>` : ''}<div class="flash" id="flash"></div><script>${JS}</script></body></html>`, { waitUntil: 'load' });
   await p.evaluate(() => document.fonts.ready);
   const dir = path.join(work, 'frames'); fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir);
   const N = Math.ceil(TOTAL * FPS);
