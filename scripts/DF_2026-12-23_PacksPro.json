@@ -1,0 +1,125 @@
+{
+ "name": "DF_2026-12-23_PacksPro",
+ "lang": "es",
+ "date": "2026-12-23T20:00",
+ "theme": "Packs para la familia: uno para cada uno (sin precios en el vídeo)",
+ "caption": "¿En casa nadie duerme a oscuras? 😴 Dreamfold One para cada uno: copas 3D que bloquean la luz y audio por Bluetooth desde la banda. Packs de 2 y 3 con descuento automático al pagar. Link en la bio. #dormirmejor #antifaz #familia #ideasderegalo #rutinadenoche",
+ "tiktok_title": "Un antifaz con audio para cada uno",
+ "youtube_title": "Uno para cada uno en casa 😴 #shorts",
+ "track": "assets/music/xmas_merry_upbeat_soulfuljamtracks.mp3",
+ "trackDrop": 21.46,
+ "scenes": [
+  {
+   "type": "photo",
+   "img": "ai_reader",
+   "text": "¿En casa *nadie* duerme a oscuras? 😩",
+   "dur": 2.5,
+   "capY": 1250,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "hook": true,
+   "tag": "PROBLEMA",
+   "tagColor": "red",
+   "mood": "problem"
+  },
+  {
+   "type": "lights",
+   "text": "Pantallas, cargadores, *farolas*…",
+   "dur": 2.0,
+   "capY": 900,
+   "tag": "PROBLEMA",
+   "tagColor": "red",
+   "mood": "problem"
+  },
+  {
+   "type": "photo",
+   "img": "ai_couple",
+   "text": "Un Dreamfold One *para cada uno*",
+   "dur": 2.5,
+   "capY": 300,
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "tag": "SOLUCIÓN",
+   "tagColor": "green",
+   "drop": true
+  },
+  {
+   "type": "photo",
+   "img": "ai_gift",
+   "text": "Packs de *2 y 3* 🎁",
+   "dur": 2.0,
+   "capY": 230,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.4,
+    0.7
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_panel",
+   "text": "Cada uno con *su propio audio*",
+   "dur": 2.0,
+   "capY": 280,
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "focus": [
+    0.42,
+    0.52
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_side",
+   "text": "Copas 3D: *sin presión* en los párpados",
+   "dur": 2.0,
+   "capY": 1350,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_pov",
+   "text": "*Descuento automático* al pagar",
+   "dur": 2.0,
+   "capY": 300,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 2.5,
+   "cta": "Link en la bio",
+   "sub": ""
+  }
+ ]
+}
