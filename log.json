@@ -235,5 +235,35 @@
    "tiktok",
    "youtube"
   ]
+ },
+ {
+  "date": "2026-12-23T13:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_2026-12-23_AmanecerPro",
+  "style": "pro",
+  "theme": "Mañanas: la luz de la mañana te despierta antes de tiempo (bloquea la luz)",
+  "hook": "¿La luz te despierta antes de tiempo? ☀️",
+  "track": "assets/music/xmas_upbeat_themountain.mp3",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-23_AmanecerPro.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=974066684876048455",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
+ },
+ {
+  "date": "2026-12-23T20:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_2026-12-23_PacksPro",
+  "style": "pro",
+  "theme": "Packs para la familia: uno para cada uno (sin precios en el vídeo)",
+  "hook": "¿En casa nadie duerme a oscuras? 😩",
+  "track": "assets/music/xmas_merry_upbeat_soulfuljamtracks.mp3",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-23_PacksPro.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=-2705607123770586802",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
  }
 ]
