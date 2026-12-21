@@ -265,5 +265,35 @@
    "tiktok",
    "youtube"
   ]
+ },
+ {
+  "date": "2026-12-24T13:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_2026-12-24_LucesPro",
+  "style": "pro",
+  "theme": "Luces de Navidad (balcones, calle, árbol) que entran en el dormitorio por la noche",
+  "hook": "Luces de Navidad… hasta en tu cama 🎄",
+  "track": "assets/music/xmas_happy_starostin.mp3",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-24_LucesPro.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=6360362939004375032",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
+ },
+ {
+  "date": "2026-12-24T20:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_2026-12-24_PantallaPro",
+  "style": "pro",
+  "theme": "Dejar la pantalla del móvil en la cama: escuchar tu audio a oscuras en vez de mirar el móvil",
+  "hook": "¿Un vídeo más antes de dormir? 📱",
+  "track": "assets/music/xmas_once_upon_bombinsound.mp3",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-24_PantallaPro.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=-8023298023948467793",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
  }
 ]
