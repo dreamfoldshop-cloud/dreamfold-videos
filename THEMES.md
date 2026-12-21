@@ -19,3 +19,5 @@ Pick ones not used in the last 14 days (see log.json). New themes may be added i
 15. "Lo que hay dentro del antifaz": copas, altavoces, módulo, botones (tour del producto)
 16. Mañanas: despertar con la luz del sol de verano a las 6 (bloquea la luz)
 17. Packs: 3 por 105 € para la familia (solo hechos reales de precio)
+18. Luces de Navidad (balcones, calle, árbol) que entran en el dormitorio (solo hasta el 25 dic 2026)
+19. Dejar la pantalla del móvil en la cama: escuchar tu audio a oscuras con los botones del antifaz

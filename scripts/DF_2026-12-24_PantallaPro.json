@@ -1,0 +1,110 @@
+{
+ "name": "DF_2026-12-24_PantallaPro",
+ "lang": "es",
+ "date": "2026-12-24T20:00",
+ "theme": "Dejar la pantalla del móvil en la cama: escuchar tu audio a oscuras en vez de mirar el móvil",
+ "caption": "¿Acabas mirando el móvil en la cama? 📱 Con Dreamfold One dejas la pantalla: tu podcast o música suena desde la banda por Bluetooth, controlas volumen y pausa con los botones del antifaz y las copas 3D bloquean la luz. Link en la bio. #dormirmejor #antifaz #rutinadenoche #desconectar #podcast",
+ "tiktok_title": "Deja la pantalla, escucha a oscuras",
+ "youtube_title": "Deja la pantalla y escucha a oscuras 📱 #shorts",
+ "track": "assets/music/xmas_once_upon_bombinsound.mp3",
+ "trackDrop": 73.78,
+ "scenes": [
+  {
+   "type": "photo",
+   "img": "ai_reader",
+   "text": "¿*Un vídeo más* antes de dormir? 📱",
+   "dur": 2.5,
+   "capY": 1250,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "hook": true,
+   "tag": "PROBLEMA",
+   "tagColor": "red",
+   "mood": "problem"
+  },
+  {
+   "type": "lights",
+   "text": "Pantalla, luz *y ojos abiertos*",
+   "dur": 2.0,
+   "capY": 900,
+   "tag": "PROBLEMA",
+   "tagColor": "red",
+   "mood": "problem"
+  },
+  {
+   "type": "photo",
+   "img": "ai_pov",
+   "text": "Deja el móvil. *Ponte esto*",
+   "dur": 2.5,
+   "capY": 300,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "tag": "SOLUCIÓN",
+   "tagColor": "green",
+   "drop": true
+  },
+  {
+   "type": "photo",
+   "img": "ai_side",
+   "text": "Tu audio *desde la banda*",
+   "dur": 2.0,
+   "capY": 1350,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_panel",
+   "text": "Volumen y pausa *sin pantalla*",
+   "dur": 2.0,
+   "capY": 280,
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "focus": [
+    0.42,
+    0.52
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_couple",
+   "text": "Copas 3D que *bloquean la luz*",
+   "dur": 2.0,
+   "capY": 300,
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 2.5,
+   "cta": "Link en la bio",
+   "sub": ""
+  }
+ ]
+}

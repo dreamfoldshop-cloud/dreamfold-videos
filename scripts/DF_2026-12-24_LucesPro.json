@@ -1,0 +1,125 @@
+{
+ "name": "DF_2026-12-24_LucesPro",
+ "lang": "es",
+ "date": "2026-12-24T13:00",
+ "theme": "Luces de Navidad (balcones, calle, árbol) que entran en el dormitorio por la noche",
+ "caption": "Luces de Navidad por todas partes… también en tu dormitorio 🎄 Dreamfold One tiene copas 3D que bloquean la luz sin presionar los párpados, y tu música suena desde la banda por Bluetooth. Link en la bio. #navidad #dormirmejor #antifaz #lucesdenavidad #rutinadenoche",
+ "tiktok_title": "Las luces de Navidad no te dejan dormir",
+ "youtube_title": "Luces de Navidad hasta en la cama 🎄 #shorts",
+ "track": "assets/music/xmas_happy_starostin.mp3",
+ "trackDrop": 67.86,
+ "scenes": [
+  {
+   "type": "lights",
+   "text": "Luces de Navidad… *hasta en tu cama* 🎄",
+   "dur": 2.5,
+   "capY": 900,
+   "hook": true,
+   "tag": "PROBLEMA",
+   "tagColor": "red",
+   "mood": "problem"
+  },
+  {
+   "type": "photo",
+   "img": "ai_reader",
+   "text": "Y la lámpara *sigue encendida*",
+   "dur": 2.0,
+   "capY": 1250,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "tag": "PROBLEMA",
+   "tagColor": "red",
+   "mood": "problem"
+  },
+  {
+   "type": "photo",
+   "img": "ai_side",
+   "text": "Copas 3D: *a oscuras* al instante",
+   "dur": 2.5,
+   "capY": 1350,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "tag": "SOLUCIÓN",
+   "tagColor": "green",
+   "drop": true
+  },
+  {
+   "type": "photo",
+   "img": "ai_pov",
+   "text": "*Sin presión* en los párpados",
+   "dur": 2.0,
+   "capY": 300,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_panel",
+   "text": "Pausa tu música *desde el antifaz*",
+   "dur": 2.0,
+   "capY": 280,
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "focus": [
+    0.42,
+    0.52
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_gift",
+   "text": "Un regalo para quien *duerme con luz* 🎁",
+   "dur": 2.0,
+   "capY": 230,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.4,
+    0.7
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_plane",
+   "text": "Y en el viaje *a casa* ✈️",
+   "dur": 2.0,
+   "capY": 1350,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 2.5,
+   "cta": "Link en la bio",
+   "sub": ""
+  }
+ ]
+}
