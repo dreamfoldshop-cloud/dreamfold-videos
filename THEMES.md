@@ -21,3 +21,5 @@ Pick ones not used in the last 14 days (see log.json). New themes may be added i
 17. Packs: 3 por 105 € para la familia (solo hechos reales de precio)
 18. Luces de Navidad (balcones, calle, árbol) que entran en el dormitorio (solo hasta el 25 dic 2026)
 19. Dejar la pantalla del móvil en la cama: escuchar tu audio a oscuras con los botones del antifaz
+20. Dormir fuera de casa: casa de la familia, cuarto de invitados con luz (versión navideña solo hasta el 25 dic 2026)
+21. Tu pareja ronca: ponte tu ruido blanco o tu música (nunca prometer que bloquea el ruido)

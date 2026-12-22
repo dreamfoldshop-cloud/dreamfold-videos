@@ -295,5 +295,35 @@
    "tiktok",
    "youtube"
   ]
+ },
+ {
+  "date": "2026-12-25T13:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_2026-12-25_FueraDeCasaPro",
+  "style": "pro",
+  "theme": "Dormir fuera de casa en Navidad (casa de la familia, cuarto de invitados con luz)",
+  "hook": "¿En Navidad duermes fuera de casa? 🎄",
+  "track": "assets/music/xmas_upbeat_themountain.mp3",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-25_FueraDeCasaPro.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=4408530224117007143",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
+ },
+ {
+  "date": "2026-12-25T20:00",
+  "timezone": "Europe/Lisbon",
+  "name": "DF_2026-12-25_RonquidosPro",
+  "style": "pro",
+  "theme": "Tu pareja ronca: ponte tu ruido blanco o tu música en el antifaz (sin prometer que bloquea el ruido)",
+  "hook": "¿Tu pareja ronca otra vez? 😩",
+  "track": "assets/music/xmas_upbeat_atlasaudio.mp3",
+  "url": "https://raw.githubusercontent.com/dreamfoldshop-cloud/dreamfold-videos/main/out/DF_2026-12-25_RonquidosPro.mp4",
+  "metricool": "https://app.metricool.com/planner/calendar?blogId=8101410&openWithPostUuid=3390239691236067085",
+  "providers": [
+   "tiktok",
+   "youtube"
+  ]
  }
 ]
