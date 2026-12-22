@@ -1,0 +1,125 @@
+{
+ "name": "DF_2026-12-25_RonquidosPro",
+ "lang": "es",
+ "date": "2026-12-25T20:00",
+ "theme": "Tu pareja ronca: ponte tu ruido blanco o tu música en el antifaz (sin prometer que bloquea el ruido)",
+ "caption": "¿Tu pareja ronca y tú sigues despierto? 😩 Con Dreamfold One te pones tu ruido blanco o tu música: suena desde los altavoces finos de la banda, por Bluetooth desde tu móvil, y las copas 3D bloquean la luz. Link en la bio. #ronquidos #pareja #ruidoblanco #dormirmejor #antifaz",
+ "tiktok_title": "Cuando tu pareja ronca",
+ "youtube_title": "Cuando tu pareja ronca 😩 #shorts",
+ "track": "assets/music/xmas_upbeat_atlasaudio.mp3",
+ "trackDrop": 8.59,
+ "scenes": [
+  {
+   "type": "photo",
+   "img": "ai_reader",
+   "text": "¿Tu pareja *ronca* otra vez? 😩",
+   "dur": 2.5,
+   "capY": 1250,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "hook": true,
+   "tag": "PROBLEMA",
+   "tagColor": "red",
+   "mood": "problem"
+  },
+  {
+   "type": "lights",
+   "text": "Tú, *despierto* mirando las luces",
+   "dur": 2.0,
+   "capY": 900,
+   "tag": "PROBLEMA",
+   "tagColor": "red",
+   "mood": "problem"
+  },
+  {
+   "type": "photo",
+   "img": "ai_side",
+   "text": "Ponte tu *ruido blanco*",
+   "dur": 2.5,
+   "capY": 1350,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "tag": "SOLUCIÓN",
+   "tagColor": "green",
+   "drop": true
+  },
+  {
+   "type": "photo",
+   "img": "ai_panel",
+   "text": "Sube el volumen *en el antifaz*",
+   "dur": 2.0,
+   "capY": 280,
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "focus": [
+    0.42,
+    0.52
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_pov",
+   "text": "Altavoces finos *dentro de la banda*",
+   "dur": 2.0,
+   "capY": 300,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_couple",
+   "text": "Copas 3D que *bloquean la luz*",
+   "dur": 2.0,
+   "capY": 300,
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ]
+  },
+  {
+   "type": "photo",
+   "img": "ai_plane",
+   "text": "También *fuera de casa*",
+   "dur": 2.0,
+   "capY": 1350,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "type": "end",
+   "dur": 2.5,
+   "cta": "Link en la bio",
+   "sub": ""
+  }
+ ]
+}
