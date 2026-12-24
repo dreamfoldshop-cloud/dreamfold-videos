@@ -1,0 +1,95 @@
+{
+ "name": "DF_META_G_snoring_EN_voice",
+ "lang": "en",
+ "premium": true,
+ "music": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "img": "ai_reader",
+   "dur": 2.6,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "text": "Partner *snores?*",
+   "capY": 1180,
+   "mood": "problem",
+   "hook": true
+  },
+  {
+   "type": "clip",
+   "src": "assets/clips/panel_press.mp4",
+   "from": 0,
+   "dur": 1.7,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "text": "Play your | *white noise.*",
+   "capY": 1180
+  },
+  {
+   "type": "clip",
+   "src": "assets/clips/side8.mp4",
+   "from": 0.2,
+   "dur": 3.0,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "text": "Thin speakers | *in the band*",
+   "capY": 1180
+  },
+  {
+   "type": "photo",
+   "img": "ai_pov",
+   "dur": 3.67,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "text": "No earbuds. | *Pause and volume here.*",
+   "capY": 1180
+  },
+  {
+   "type": "clip",
+   "src": "assets/clips/sheets.mp4",
+   "from": 0,
+   "dur": 3.24,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "text": "3D cups: | *nothing presses* on your eyes",
+   "capY": 1180
+  },
+  {
+   "type": "end",
+   "dur": 3.13,
+   "product": "Dreamfold One",
+   "cta": "Shop now",
+   "sub": "Free tracked shipping"
+  }
+ ]
+}

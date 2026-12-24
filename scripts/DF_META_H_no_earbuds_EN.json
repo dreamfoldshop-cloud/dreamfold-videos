@@ -1,0 +1,109 @@
+{
+ "name": "DF_META_H_no_earbuds_EN",
+ "lang": "en",
+ "premium": true,
+ "music": false,
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "assets/clips/side8.mp4",
+   "from": 0.2,
+   "dur": 3.0,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "text": "Stop sleeping | *in earbuds.*",
+   "capY": 1180,
+   "hook": true
+  },
+  {
+   "type": "clip",
+   "src": "assets/clips/panel8.mp4",
+   "from": 6.35,
+   "dur": 1.6,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.55,
+    0.55
+   ],
+   "text": "The speakers sit | *in the band*",
+   "capY": 1180
+  },
+  {
+   "type": "photo",
+   "img": "ai_panel",
+   "dur": 2.2,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "text": "Volume and pause, | *on the mask*",
+   "capY": 1180
+  },
+  {
+   "type": "clip",
+   "src": "assets/clips/sheets.mp4",
+   "from": 0,
+   "dur": 3.4,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "text": "3D cups: room | *for your eyes*",
+   "capY": 1180
+  },
+  {
+   "type": "photo",
+   "img": "ai_pov",
+   "dur": 2.3,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "text": "Removable module. | *Hand washable.*",
+   "capY": 1180
+  },
+  {
+   "type": "photo",
+   "img": "ai_plane",
+   "dur": 2.0,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "text": "At home or *on the go*",
+   "capY": 1180
+  },
+  {
+   "type": "end",
+   "dur": 3.0,
+   "product": "Dreamfold One",
+   "cta": "Shop now",
+   "sub": "Free tracked shipping"
+  }
+ ]
+}
